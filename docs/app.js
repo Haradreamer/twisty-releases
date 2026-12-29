@@ -400,10 +400,23 @@
     obs.observe(heroSection);
   }
 
-  // --- Live GitHub Releases Hydration (Auto-updates APK button, version, SHA-256 & changelog) ---
+  // --- Live Release Hydration (latest.json first = zero rate-limit, then live GitHub API if newer) ---
+  var activeReleaseState = null;
+
+  function cmpVer(a, b) {
+    var pa = String(a || '').replace(/^v/, '').split('.').map(function (n) { return parseInt(n, 10) || 0; });
+    var pb = String(b || '').replace(/^v/, '').split('.').map(function (n) { return parseInt(n, 10) || 0; });
+    var len = Math.max(pa.length, pb.length);
+    for (var i = 0; i < len; i++) {
+      var da = pa[i] || 0;
+      var db = pb[i] || 0;
+      if (da !== db) return da > db ? 1 : -1;
+    }
+    return 0;
+  }
+
   function pickApk(assets) {
     if (!Array.isArray(assets)) return null;
-    // Prefer twisty-v*.apk over legacy boosty-tv-v*.apk
     var preferred = assets.find(function (a) { return /^twisty-v\d+(?:\.\d+)*\.apk$/.test(a.name); });
     if (preferred) return preferred;
     return assets.find(function (a) { return APK_RE.test(a.name); }) || null;
@@ -437,94 +450,139 @@
     return out;
   }
 
-  function hydrateFromGitHub() {
+  function renderReleaseState(state) {
+    if (!state || !state.tag) return;
+    if (activeReleaseState && cmpVer(state.tag, activeReleaseState.tag) < 0) return;
+    activeReleaseState = state;
+
+    var pillText = document.getElementById('heroVersionText');
+    if (pillText) {
+      pillText.textContent = state.tag + ' · ' + state.sizeMb + (currentLang === 'en' ? ' MB' : ' МБ') + ' · Android TV 6.0+';
+    }
+
+    document.querySelectorAll('.js-apk-meta').forEach(function (el) {
+      el.textContent = state.tag;
+    });
+
+    if (state.apkUrl) {
+      document.querySelectorAll('.js-apk-link').forEach(function (a) {
+        a.setAttribute('href', state.apkUrl);
+      });
+      if (adbCode && state.apkName) {
+        adbCode.textContent = 'adb connect 192.168.1.XXX:5555\nadb install -r ' + state.apkName;
+      }
+      var shaEl = document.getElementById('shaDisplay');
+      if (shaEl && state.sha256) {
+        shaEl.textContent = 'SHA-256: ' + state.sha256.slice(0, 16) + '…';
+        shaEl.title = 'sha256:' + state.sha256;
+      }
+    }
+
+    var grid = document.getElementById('releasesGrid');
+    if (!grid || !Array.isArray(state.releases) || !state.releases.length) return;
+    grid.innerHTML = '';
+    state.releases.slice(0, 3).forEach(function (rel) {
+      var card = document.createElement('article');
+      card.className = 'card release-card';
+
+      var top = document.createElement('div');
+      top.className = 'release-top';
+      var badge = document.createElement('span');
+      badge.className = 'release-tag';
+      badge.textContent = rel.tag;
+      var dt = document.createElement('span');
+      dt.className = 'release-date';
+      dt.textContent = rel.publishedAt ? formatDate(rel.publishedAt) : (rel.dateRu || '');
+      top.appendChild(badge);
+      top.appendChild(dt);
+      card.appendChild(top);
+
+      var ul = document.createElement('ul');
+      var bullets = Array.isArray(rel.bullets) && rel.bullets.length ? rel.bullets : [rel.name || rel.tag];
+      bullets.forEach(function (b) {
+        var li = document.createElement('li');
+        li.textContent = b;
+        ul.appendChild(li);
+      });
+      card.appendChild(ul);
+
+      var dl = document.createElement('a');
+      dl.className = 'release-dl';
+      dl.target = '_blank';
+      dl.rel = 'noopener';
+      dl.href = rel.apkUrl || rel.htmlUrl;
+      dl.textContent = (rel.apkName || rel.tag) + ' →';
+      card.appendChild(dl);
+
+      grid.appendChild(card);
+    });
+  }
+
+  function hydrateReleases() {
     if (!window.fetch) return;
+
+    // 1. Same-origin latest.json (auto-synced by GitHub Actions on every release, zero API limits)
+    fetch('latest.json?t=' + Math.floor(Date.now() / 60000), { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (!data || !data.tag) return;
+        renderReleaseState({
+          tag: data.tag,
+          sizeMb: data.size_mb || '3.63',
+          apkName: data.apk_name,
+          apkUrl: data.apk_url || data.latest_url,
+          sha256: data.sha256 || '',
+          releases: (data.releases || []).map(function (rel) {
+            return {
+              tag: rel.tag,
+              name: rel.name,
+              publishedAt: rel.published_at,
+              dateRu: rel.date_ru,
+              apkName: rel.apk_name,
+              apkUrl: rel.apk_url,
+              htmlUrl: rel.html_url,
+              bullets: rel.bullets
+            };
+          })
+        });
+      })
+      .catch(function () {});
+
+    // 2. Live GitHub Releases API check (catches a brand-new release even before Pages finishes rebuilding)
     fetch(API_URL, { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (releases) {
         if (!Array.isArray(releases) || !releases.length) return;
         var valid = releases.filter(function (r) { return !r.draft && !r.prerelease; });
         if (!valid.length) return;
+        valid.sort(function (a, b) { return cmpVer(b.tag_name, a.tag_name); });
 
         var latest = valid[0];
         var apk = pickApk(latest.assets);
-        var tag = latest.tag_name || 'v1.1.3';
-        var mb = apk && apk.size ? (apk.size / (1024 * 1024)).toFixed(2) : '3.63';
+        if (!apk) return;
 
-        var pillText = document.getElementById('heroVersionText');
-        if (pillText) {
-          pillText.textContent = tag + ' · ' + mb + (currentLang === 'en' ? ' MB' : ' МБ') + ' · Android TV 6.0+';
-        }
-
-        document.querySelectorAll('.js-apk-meta').forEach(function (el) {
-          el.textContent = tag;
-        });
-
-        if (apk && apk.browser_download_url) {
-          document.querySelectorAll('.js-apk-link').forEach(function (a) {
-            a.setAttribute('href', apk.browser_download_url);
-          });
-          if (adbCode) {
-            adbCode.textContent = 'adb connect 192.168.1.XXX:5555\nadb install -r ' + apk.name;
-          }
-          var shaEl = document.getElementById('shaDisplay');
-          if (shaEl && apk.digest) {
-            shaEl.textContent = 'SHA-256: ' + String(apk.digest).replace(/^sha256:/, '').slice(0, 16) + '…';
-            shaEl.title = String(apk.digest);
-          }
-        }
-
-        var grid = document.getElementById('releasesGrid');
-        if (!grid) return;
-        var topThree = valid.slice(0, 3);
-        grid.innerHTML = '';
-        topThree.forEach(function (rel) {
-          var relApk = pickApk(rel.assets);
-          var card = document.createElement('article');
-          card.className = 'card release-card';
-
-          var top = document.createElement('div');
-          top.className = 'release-top';
-          var badge = document.createElement('span');
-          badge.className = 'release-tag';
-          badge.textContent = rel.tag_name;
-          var dt = document.createElement('span');
-          dt.className = 'release-date';
-          dt.textContent = formatDate(rel.published_at);
-          top.appendChild(badge);
-          top.appendChild(dt);
-          card.appendChild(top);
-
-          var bullets = extractBullets(rel.body);
-          var ul = document.createElement('ul');
-          if (bullets.length) {
-            bullets.forEach(function (b) {
-              var li = document.createElement('li');
-              li.textContent = b;
-              ul.appendChild(li);
-            });
-          } else {
-            var li = document.createElement('li');
-            li.textContent = rel.name || rel.tag_name;
-            ul.appendChild(li);
-          }
-          card.appendChild(ul);
-
-          var dl = document.createElement('a');
-          dl.className = 'release-dl';
-          dl.target = '_blank';
-          dl.rel = 'noopener';
-          dl.href = (relApk && relApk.browser_download_url) || rel.html_url;
-          dl.textContent = (relApk ? relApk.name : rel.tag_name) + ' →';
-          card.appendChild(dl);
-
-          grid.appendChild(card);
+        renderReleaseState({
+          tag: latest.tag_name,
+          sizeMb: apk.size ? (apk.size / (1024 * 1024)).toFixed(2) : '3.63',
+          apkName: apk.name,
+          apkUrl: apk.browser_download_url,
+          sha256: apk.digest ? String(apk.digest).replace(/^sha256:/, '') : '',
+          releases: valid.slice(0, 3).map(function (rel) {
+            var ra = pickApk(rel.assets);
+            return {
+              tag: rel.tag_name,
+              name: rel.name,
+              publishedAt: rel.published_at,
+              apkName: ra ? ra.name : '',
+              apkUrl: ra ? ra.browser_download_url : rel.html_url,
+              htmlUrl: rel.html_url,
+              bullets: extractBullets(rel.body)
+            };
+          })
         });
       })
-      .catch(function () {
-        // Static fallback already rendered cleanly
-      });
+      .catch(function () {});
   }
 
-  hydrateFromGitHub();
+  hydrateReleases();
 })();

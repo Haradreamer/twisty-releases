@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📥 Скачать последнюю версию Twisty"
+    url: https://github.com/Haradreamer/twisty-releases/releases/latest
+    about: "Сначала проверьте, воспроизводится ли проблема на самом свежем релизе."
+  - name: "📋 История изменений (Changelog)"
+    url: https://github.com/Haradreamer/twisty-releases/blob/main/CHANGELOG.md
+    about: "Список нововведений и исправлений в последних версиях."

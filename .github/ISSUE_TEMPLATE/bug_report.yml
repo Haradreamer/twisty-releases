@@ -1,0 +1,68 @@
+name: "🐛 Сообщить об ошибке (Bug Report)"
+description: "Расскажите о проблеме, чтобы мы могли её воспроизвести и исправить"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за обратную связь! Пожалуйста, заполните поля ниже — это сильно ускорит поиск причины.
+  - type: input
+    id: version
+    attributes:
+      label: Версия Twisty
+      description: Посмотреть можно в Настройках → Система → Обновление (или имя установленного APK)
+      placeholder: "например, v0.9.26"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Устройство и версия Android TV
+      description: Модель ТВ, приставки или проектора и версия Android
+      placeholder: "например, Ugoos AM6 (Android 9), Nvidia Shield TV, Google TV Streamer"
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: Сервис / раздел
+      options:
+        - "Boosty"
+        - "Twitch"
+        - "Оба сервиса / Главный экран"
+        - "Плеер / Внешний плеер"
+        - "Авторизация"
+        - "Настройки / Интерфейс / Темы"
+        - "Автообновление"
+    validations:
+      required: true
+  - type: dropdown
+    id: player
+    attributes:
+      label: Используемый плеер (если касается воспроизведения)
+      options:
+        - "Не относится к плееру"
+        - "Встроенный плеер Twisty"
+        - "Vimu Media Player"
+        - "Другой внешний плеер"
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: Что произошло и как воспроизвести?
+      description: Опишите по шагам, что вы делали, что ожидали увидеть и что произошло вместо этого.
+      placeholder: |
+        1. Открываю ...
+        2. Нажимаю ...
+        3. Происходит ...
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Дополнительные детали (скриншоты, фото, логи)
+      description: Можно прикрепить фото экрана, скриншот или фрагмент logcat.
+    validations:
+      required: false

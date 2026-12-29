@@ -1,0 +1,27 @@
+name: "💡 Предложить улучшение (Feature Request)"
+description: "Идея новой функции или улучшения интерфейса Twisty"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу решает предложение?
+      description: Опишите сценарий использования на телевизоре/приставке.
+      placeholder: "Например: хочется быстро переключать ... прямо с пульта"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Как вы видите реализацию?
+      description: Опишите желаемое поведение или внешний вид.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Примеры из других TV-приложений или доп. контекст
+      placeholder: "Например, как сделано в SmartTube / Lampa / ..."
+    validations:
+      required: false

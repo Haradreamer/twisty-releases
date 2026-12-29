@@ -2,7 +2,7 @@ name: Sync Latest APK & Landing Page
 
 on:
   release:
-    types: [published, released, edited, deleted]
+    types: [published, edited, deleted]
   workflow_dispatch:
 
 permissions:
@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: sync-latest-apk
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   sync:
@@ -35,6 +35,7 @@ jobs:
           if ! git diff --cached --quiet; then
             TAG=$(python3 -c "import json; print(json.load(open('docs/latest.json', encoding='utf-8'))['tag'])")
             git commit -m "chore(site): auto-sync landing & download link to ${TAG}"
+            git pull --rebase origin main
             git push origin HEAD:main
           else
             echo "Landing files already up to date."

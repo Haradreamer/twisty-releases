@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0D0C14" id="metaThemeColor" />
   <title>Twisty — Boosty и Twitch для Android TV и проекторов</title>
-  <meta name="description" content="Неофициальный клиент Boosty и Twitch для Android TV, Google TV и проекторов. Прямые эфиры, живой чат, глобальный поиск, избранное, 3 темы и управление пультом." />
+  <meta name="description" content="Неофициальный клиент Boosty и Twitch для Android TV, Google TV и проекторов. Twitch 1080p в РФ, живой чат Twitch (7TV/BTTV/FFZ) и Boosty, AFR, таймер сна, гибридный поиск и 3 темы." />
   <link rel="canonical" href="https://haradreamer.github.io/twisty-releases/" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/icon-200.png" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://haradreamer.github.io/twisty-releases/" />
   <meta property="og:title" content="Twisty — Boosty и Twitch для Android TV" />
-  <meta property="og:description" content="Подписки Boosty, прямые эфиры Twitch с живым чатом, избранное, глобальный поиск, 3 темы и внешние плееры — под обычный пульт." />
+  <meta property="og:description" content="Boosty + Twitch на Android TV: 1080p в РФ, живой чат с 7TV/BTTV/FFZ и чат Boosty, AFR, таймер сна, гибридный поиск, 3 темы и внешние плееры." />
   <meta property="og:image" content="https://haradreamer.github.io/twisty-releases/assets/og-banner.jpg" />
   <meta property="og:image:width" content="1344" />
   <meta property="og:image:height" content="756" />
@@ -109,7 +109,7 @@
           </h1>
 
           <p class="hero-subtitle" data-i18n="heroSubtitle">
-            Подписки, прямые эфиры, живой чат, избранное и полный глобальный поиск — в единой оболочке Glass &amp; Capsule для Android TV, Google TV и проекторов.
+            Подписки Boosty с синхронизацией прогресса, Twitch 1080p в РФ, живые чаты с 7TV/BTTV/FFZ, AFR, таймер сна и гибридный поиск — в единой оболочке Glass &amp; Capsule для Android TV и проекторов.
           </p>
 
           <div class="hero-actions">
@@ -192,7 +192,7 @@
             </div>
             <h3 data-i18n="f1Title">Boosty и Twitch — вместе или по отдельности</h3>
             <p data-i18n="f1Text">
-              Переключайте режим работы в один клик: объединённый Twisty, только Boosty или только Twitch. Отслеживаемые стримы всегда сверху с HD-превью 1280×720, а фоновый монитор каждые 30 секунд покажет компактное угловое уведомление о старте эфира — даже поверх видео.
+              Три режима в один клик: объединённый Twisty, только Boosty или только Twitch. Прогресс просмотра синхронизируется с сервером Boosty, превью стримов (1280×720) обновляются каждые 5 минут, а фоновый монитор каждые 30 секунд покажет угловое уведомление о старте эфира — даже поверх видео.
             </p>
             <div class="mini-modes" aria-hidden="true">
               <span class="mini-pill">⚡ Boosty</span>
@@ -204,24 +204,26 @@
           <!-- Card 2: Player + Chat + External -->
           <article class="card">
             <div class="card-badges">
-              <span class="tag">Media3</span>
-              <span class="tag">Vimu / MX / VLC</span>
+              <span class="tag">1080p РФ</span>
+              <span class="tag">7TV · BTTV · FFZ</span>
+              <span class="tag">AFR · Таймер сна</span>
             </div>
-            <h3 data-i18n="f2Title">Плеер, живой чат и внешние плееры</h3>
+            <h3 data-i18n="f2Title">Плеер Media3, живые чаты и внешние плееры</h3>
             <p data-i18n="f2Text">
-              Встроенный Media3 с выбором качества (Авто / 360p–1440p / На выбор), скоростью, дорожками и субтитрами. Живой чат Twitch в 3 режимах (Выкл · Поверх видео · Окно сбоку), фильтрация рекламы, тройная защита от сна и ресинк после длинной паузы.
+              Twitch 1080p в РФ (прокси только M3U8), Low-Latency AdBlock (~6 с), живой чат для Twitch (история Robotty, 7TV/BTTV/FFZ, шрифт S/M/L) и Boosty в 3 режимах. Auto Frame Rate под частоту HDMI, таймер сна 15–90 мин, защита от сна, ресинк после паузы и внешние плееры (Vimu / MX / VLC).
             </p>
           </article>
 
           <!-- Card 3: Global search + Favorites + Context menu -->
           <article class="card">
             <div class="card-badges">
+              <span class="tag">⚡ Поиск ~300 мс</span>
               <span class="tag">★ Избранное</span>
               <span class="tag">🎙 Голос</span>
             </div>
-            <h3 data-i18n="f3Title">Полный поиск, голос и меню по удержанию OK</h3>
+            <h3 data-i18n="f3Title">Гибридный поиск, голос и меню по удержанию OK</h3>
             <p data-i18n="f3Text">
-              Индексация всех страниц подписанных каналов: ищет по названиям, текстам постов, тегам и авторам, плюс голосовой ввод с пульта. Удерживайте OK на любом ролике, чтобы открыть канал, добавить в Избранное или найти похожие видео по тегам.
+              Мгновенный серверный поиск Boosty (~300 мс) вместе с полным локальным индексом подписок, показ активных стримов в выдаче и голосовой ввод с пульта. Удерживайте OK на ролике, чтобы открыть автора, добавить в Избранное или найти похожие видео по тегам.
             </p>
           </article>
 
@@ -229,12 +231,12 @@
           <article class="card card-wide">
             <div class="card-badges">
               <span class="tag">Glass &amp; Capsule UI</span>
-              <span class="tag">S · M · L</span>
+              <span class="tag">Android 6.0+ SSL</span>
               <span class="tag">SHA-256</span>
             </div>
-            <h3 data-i18n="f4Title">3 темы оформления, масштаб без дрожания и автообновление</h3>
+            <h3 data-i18n="f4Title">3 темы, масштаб без дрожания и автообновление</h3>
             <p data-i18n="f4Text">
-              Попробуйте переключить тему прямо на этом сайте: Фирменный стиль Twisty, строгий OLED-монохром для проектора или контрастная Светлая тема. Масштабы 86% / 100% / 115%, выход по двойному «Назад» и встроенное обновление с GitHub с проверкой SHA-256.
+              Переключите тему прямо на этом сайте: Фирменный Twisty, строгий OLED-монохром для проектора или Светлая. Масштабы 86% / 100% / 115%, вшитые SSL-сертификаты HARICA/ISRG для старых Android TV, выход по двойному «Назад» и автообновление с GitHub.
             </p>
             <div class="inline-theme-cards">
               <button type="button" class="theme-chip" data-set-theme="twisty">
@@ -367,8 +369,8 @@ adb install -r twisty-v1.3.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
                 <dd data-i18n="kArrows">Перемещение по карточкам, рядам и шторке настроек</dd>
               </div>
               <div class="key-row">
-                <dt><kbd>OK</kbd></dt>
-                <dd data-i18n="kOk">Открыть видео, прямой эфир или страницу автора</dd>
+                <dt><kbd>OK</kbd> / <kbd>▶</kbd></dt>
+                <dd data-i18n="kOk">Открыть видео, прямой эфир или страницу автора (Play запускает с карточки)</dd>
               </div>
               <div class="key-row">
                 <dt><kbd data-i18n="kHoldOkKey">Удержание OK</kbd></dt>
@@ -394,7 +396,7 @@ adb install -r twisty-v1.3.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               </div>
               <div class="key-row">
                 <dt><kbd>↑</kbd> / <kbd>↓</kbd> / <kbd data-i18n="kMenuKey">Меню</kbd></dt>
-                <dd data-i18n="kpMenu">Панель плеера: качество, скорость, аудио, субтитры, чат Twitch</dd>
+                <dd data-i18n="kpMenu">Панель плеера: качество, скорость, аудио, субтитры, чат (Twitch/Boosty), таймер сна</dd>
               </div>
               <div class="key-row">
                 <dt><kbd data-i18n="kBackSingle">Назад</kbd></dt>
@@ -488,6 +490,11 @@ adb install -r twisty-v1.3.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
           <details class="faq-item">
             <summary data-i18n="q4">Можно ли смотреть через Vimu Media Player или другой внешний плеер?</summary>
             <p data-i18n="a4">Да. В Настройках → Воспроизведение → Плеер выберите установленный внешний плеер (Vimu, MX Player, VLC и др.). Twisty передаст выбранное качество потока и сохранит позицию просмотра после возврата.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q6">Как работает Twitch 1080p в РФ?</summary>
+            <p data-i18n="a6">При включении опции «1080p РФ» в Настройках проксируется только текстовый M3U8 master-плейлист через ReYohoho — видео-трафик и токены аккаунта не проксируются. Если прокси не отвечает за 3–5 секунд, плеер сам переключается на прямой Twitch.</p>
           </details>
 
           <details class="faq-item">

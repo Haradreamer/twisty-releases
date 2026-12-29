@@ -5,7 +5,7 @@
 <h1>Twisty</h1>
 
 <p><strong>Boosty &amp; Twitch on the big screen for Android TV.</strong><br/>
-Subscriptions, live streams, live chat, and smart search — built for TV remotes.</p>
+Subscriptions, live streams, live chat, favorites, and full global search — built for TV remotes.</p>
 
 <p>
   <a href="https://github.com/Haradreamer/twisty-releases/releases/latest">
@@ -44,12 +44,12 @@ Subscriptions, live streams, live chat, and smart search — built for TV remote
 ## ✨ Features
 
 - **Boosty + Twitch in one TV app** — switch between `Twisty` (combined), `Boosty`-only, or `Twitch`-only modes at any time.
-- **Unified feed & Live row** — "Continue Watching", new subscription uploads, full creator pages with tag filters, plus live Twitch & Boosty streams right at the top.
-- **Built-in & External players** — Media3/ExoPlayer with quality selection (`Auto`, `360p`–`1440p`, or `Ask`), playback speed, audio tracks, and subtitles; plus external player support (e.g. **Vimu Media Player**) with progress sync.
-- **3-mode Twitch live chat** — toggle between **Off**, **Overlay** (translucent gradient), and **Split screen** right inside the player, alongside Twitch stream ad filtering.
-- **Glass & Capsule UI + 3 themes** — *Dark Minimal*, *Light Minimal*, and *Twisty Signature* (`#9146FF → #F15F2C`), UI scaling (`86% / 100% / 114%`), and instant `RU / EN` language switch.
-- **Smart & Voice Search** — progressive cross-channel search by title and tags plus Android TV voice input.
-- **In-app Auto-Updater** — checks GitHub Releases automatically or manually from Settings, with `SHA-256` verification.
+- **Unified feed & Live monitoring** — "Continue Watching", new subscription uploads, full creator pages, live Twitch & Boosty streams at the top (with HD `1280×720` Twitch previews), plus 30-second live monitoring with compact corner alerts even over active playback.
+- **Favorites (`★`) & Long-press menu** — hold **OK** (or press **Menu**) on any video card to open the creator page, save to local **Favorites**, or find **similar videos** by matching tags.
+- **Full global & Voice Search** — background indexing across all pages of every subscribed channel (matching titles, untitled post text, tags, and authors) plus Android TV voice input.
+- **Built-in & External players** — Media3/ExoPlayer with quality selection (`Auto`, `360p`–`1440p`, or `Ask`), playback speed, audio tracks, subtitles, triple sleep/screensaver protection, A/V resync & Boosty URL auto-refresh after long pauses, plus external players (**Vimu**, **MX Player**, **VLC**) with progress sync.
+- **3-mode Twitch live chat** — toggle between **Off**, **Overlay** (translucent gradient), and **Split screen** inside the player, alongside Twitch stream ad filtering.
+- **Glass & Capsule UI + 3 themes** — *Dark Minimal*, *Light Minimal*, and *Twisty Signature* (`#9146FF → #F15F2C`), jitter-free UI scaling (`86% / 100% / 115%`), double-back exit confirmation, instant `RU / EN` switch, and in-app `SHA-256` auto-updater.
 
 ## 📥 Installation
 
@@ -58,7 +58,7 @@ Subscriptions, live streams, live chat, and smart search — built for TV remote
 1. Download **`twisty-v*.apk`** from the [Latest Release](https://github.com/Haradreamer/twisty-releases/releases/latest).
 2. Install it via a TV file manager, **Downloader**, **Send Files to TV**, or ADB:
    ```bash
-   adb install -r twisty-v0.9.26.apk
+   adb install -r twisty-v1.1.2.apk
    ```
 3. Sign in to **Boosty** (email/password/Google via on-screen virtual cursor or phone SMS) and/or **Twitch** (QR Device Code or login/password). One service is enough to get started.
 
@@ -68,8 +68,8 @@ Subscriptions, live streams, live chat, and smart search — built for TV remote
 |---|---|---|
 | **↑ ↓ ← →** | Navigate cards & menus | `← / →` seek ±10s (hold to accelerate), `↑ / ↓` open controls |
 | **OK / Enter** | Select / Open | Play / Pause |
-| **Menu** | — | Open player controls (Quality, Speed, Audio, Subtitles, Twitch Chat) |
-| **Back** | Return (preserves focus) | Hide overlay / Exit player |
+| **Long-press OK / Menu** | Context menu (Author, Favorites, Similar) | Open player controls (Quality, Speed, Audio, Subtitles, Twitch Chat) |
+| **Back** | Return (double-press on Home to exit) | Hide overlay / Exit player |
 
 ## 💬 Feedback
 

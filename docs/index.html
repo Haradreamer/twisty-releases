@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="twisty">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0D0C14" id="metaThemeColor" />
+  <title>Twisty — Boosty и Twitch для Android TV и проекторов</title>
+  <meta name="description" content="Неофициальный клиент Boosty и Twitch для Android TV, Google TV и проекторов. Прямые эфиры, живой чат, глобальный поиск, избранное, 3 темы и управление пультом." />
+  <link rel="canonical" href="https://haradreamer.github.io/twisty-releases/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icon-200.png" />
+
+  <!-- Open Graph / Telegram Rich Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://haradreamer.github.io/twisty-releases/" />
+  <meta property="og:title" content="Twisty — Boosty и Twitch для Android TV" />
+  <meta property="og:description" content="Подписки Boosty, прямые эфиры Twitch с живым чатом, избранное, глобальный поиск, 3 темы и внешние плееры — под обычный пульт." />
+  <meta property="og:image" content="https://haradreamer.github.io/twisty-releases/assets/og-banner.jpg" />
+  <meta property="og:image:width" content="1344" />
+  <meta property="og:image:height" content="756" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('twisty-theme');
+        if (t === 'twisty' || t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+        var l = localStorage.getItem('twisty-lang');
+        if (l === 'en' || l === 'ru') {
+          document.documentElement.lang = l;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
+
+  <!-- Ambient backdrop (subtle in Twisty theme, off in Dark Minimal for projector blacks) -->
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-orb orb-purple"></div>
+    <div class="ambient-orb orb-orange"></div>
+  </div>
+
+  <!-- Floating Glass Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Twisty">
+        <svg class="brand-emblem" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="twLogoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#9146FF" />
+              <stop offset="50%" stop-color="#C45295" />
+              <stop offset="100%" stop-color="#F15F2C" />
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="38" height="38" rx="11" fill="url(#twLogoGrad)" />
+          <path d="M10.5 8.5L8 12.8V26.5H13.5V31L18 26.5H23.5L31.5 19V8.5H10.5Z" fill="#FFFFFF" />
+          <rect x="14.5" y="13" width="2.8" height="7" rx="1.2" fill="#9146FF" />
+          <path d="M23.5 11.8L19.5 19.6H22.8L21.5 24.2L27.2 17.5H23.8L23.5 11.8Z" fill="#F15F2C" />
+        </svg>
+        <span class="brand-wordmark">twisty</span>
+      </a>
+
+      <nav class="nav-capsule" aria-label="Разделы">
+        <a href="#features" data-i18n="navFeatures">Возможности</a>
+        <a href="#install" data-i18n="navInstall">Установка</a>
+        <a href="#remote" data-i18n="navRemote">Пульт</a>
+        <a href="#changelog" data-i18n="navChangelog">Обновления</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <div class="capsule-group theme-switcher" role="group" aria-label="Тема оформления">
+          <button type="button" class="pill-btn" data-set-theme="twisty" aria-pressed="true" title="Фирменная тема Twisty">
+            <span class="swatch swatch-twisty" aria-hidden="true"></span>
+            <span class="pill-label" data-i18n="themeTwisty">Twisty</span>
+          </button>
+          <button type="button" class="pill-btn" data-set-theme="dark" aria-pressed="false" title="Тёмная минималистичная (OLED / проектор)">
+            <span class="swatch swatch-dark" aria-hidden="true"></span>
+            <span class="pill-label" data-i18n="themeDark">Тёмная</span>
+          </button>
+          <button type="button" class="pill-btn" data-set-theme="light" aria-pressed="false" title="Светлая минималистичная">
+            <span class="swatch swatch-light" aria-hidden="true"></span>
+            <span class="pill-label" data-i18n="themeLight">Светлая</span>
+          </button>
+        </div>
+
+        <button type="button" class="lang-btn" id="langToggle" aria-label="Switch language">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="release-pill" id="releasePill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span id="heroVersionText">v1.1.3 · 3.63 МБ · Android TV 6.0+</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroTitle">
+            Boosty и Twitch<br />на большом экране
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Подписки, прямые эфиры, живой чат, избранное и полный глобальный поиск — в единой оболочке Glass &amp; Capsule для Android TV, Google TV и проекторов.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest" rel="noopener">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m0 0l-5-5m5 5l5-5" />
+                <path d="M5 19h14" />
+              </svg>
+              <span>
+                <span data-i18n="ctaDownload">Скачать APK</span>
+                <span class="btn-meta js-apk-meta">v1.1.3</span>
+              </span>
+            </a>
+
+            <a class="btn-glass" href="https://4pda.to/forum/index.php?showtopic=1132767" target="_blank" rel="noopener">
+              <span>4PDA</span>
+            </a>
+
+            <a class="btn-glass" href="https://github.com/Haradreamer/twisty-releases" target="_blank" rel="noopener">
+              <span>GitHub</span>
+            </a>
+          </div>
+
+          <ul class="trust-row" aria-label="Ключевые факты">
+            <li data-i18n="trustFree">Бесплатно</li>
+            <li data-i18n="trustUpdate">Автообновление SHA-256</li>
+            <li data-i18n="trustPackage">ru.twisty.tv · Universal APK</li>
+          </ul>
+        </div>
+
+        <!-- Real 16:9 TV Showcase -->
+        <div class="hero-stage">
+          <div class="tv-frame">
+            <div class="tv-screen">
+              <img
+                id="stageImage"
+                src="assets/screen-home.jpg"
+                alt="Главный экран Twisty на Android TV"
+                width="1280"
+                height="720"
+                decoding="async"
+                fetchpriority="high"
+              />
+              <button type="button" class="stage-zoom" id="openLightbox" aria-label="Открыть во весь экран">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+                </svg>
+                <span data-i18n="zoomBtn">Во весь экран</span>
+              </button>
+            </div>
+            <div class="tv-chin" aria-hidden="true">
+              <span class="tv-led"></span>
+            </div>
+          </div>
+
+          <div class="stage-tabs" role="tablist" aria-label="Экраны приложения">
+            <button type="button" class="stage-tab active" role="tab" aria-selected="true" data-screen="0" data-src="assets/screen-home.jpg" data-i18n="screenHome">Главный экран</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-screen="1" data-src="assets/screen-settings.jpg" data-i18n="screenSettings">Настройки</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-screen="2" data-src="assets/screen-search.jpg" data-i18n="screenSearch">Поиск и голос</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO FEATURES -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="featEyebrow">Всё для экрана и пульта</span>
+          <h2 data-i18n="featTitle">Сделано специально для ТВ и проекторов</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card 1: Dual platform + Live monitor -->
+          <article class="card card-wide">
+            <div class="card-badges">
+              <span class="tag tag-boosty">Boosty</span>
+              <span class="tag tag-twitch">Twitch</span>
+              <span class="tag tag-live">● LIVE 30s</span>
+            </div>
+            <h3 data-i18n="f1Title">Boosty и Twitch — вместе или по отдельности</h3>
+            <p data-i18n="f1Text">
+              Переключайте режим работы в один клик: объединённый Twisty, только Boosty или только Twitch. Отслеживаемые стримы всегда сверху с HD-превью 1280×720, а фоновый монитор каждые 30 секунд покажет компактное угловое уведомление о старте эфира — даже поверх видео.
+            </p>
+            <div class="mini-modes" aria-hidden="true">
+              <span class="mini-pill">⚡ Boosty</span>
+              <span class="mini-pill">📺 Twitch</span>
+              <span class="mini-pill mini-pill-active">✦ Twisty</span>
+            </div>
+          </article>
+
+          <!-- Card 2: Player + Chat + External -->
+          <article class="card">
+            <div class="card-badges">
+              <span class="tag">Media3</span>
+              <span class="tag">Vimu / MX / VLC</span>
+            </div>
+            <h3 data-i18n="f2Title">Плеер, живой чат и внешние плееры</h3>
+            <p data-i18n="f2Text">
+              Встроенный Media3 с выбором качества (Авто / 360p–1440p / На выбор), скоростью, дорожками и субтитрами. Живой чат Twitch в 3 режимах (Выкл · Поверх видео · Окно сбоку), фильтрация рекламы, тройная защита от сна и ресинк после длинной паузы.
+            </p>
+          </article>
+
+          <!-- Card 3: Global search + Favorites + Context menu -->
+          <article class="card">
+            <div class="card-badges">
+              <span class="tag">★ Избранное</span>
+              <span class="tag">🎙 Голос</span>
+            </div>
+            <h3 data-i18n="f3Title">Полный поиск, голос и меню по удержанию OK</h3>
+            <p data-i18n="f3Text">
+              Индексация всех страниц подписанных каналов: ищет по названиям, текстам постов, тегам и авторам, плюс голосовой ввод с пульта. Удерживайте OK на любом ролике, чтобы открыть канал, добавить в Избранное или найти похожие видео по тегам.
+            </p>
+          </article>
+
+          <!-- Card 4: 3 Themes + Auto-update -->
+          <article class="card card-wide">
+            <div class="card-badges">
+              <span class="tag">Glass &amp; Capsule UI</span>
+              <span class="tag">S · M · L</span>
+              <span class="tag">SHA-256</span>
+            </div>
+            <h3 data-i18n="f4Title">3 темы оформления, масштаб без дрожания и автообновление</h3>
+            <p data-i18n="f4Text">
+              Попробуйте переключить тему прямо на этом сайте: Фирменный стиль Twisty, строгий OLED-монохром для проектора или контрастная Светлая тема. Масштабы 86% / 100% / 115%, выход по двойному «Назад» и встроенное обновление с GitHub с проверкой SHA-256.
+            </p>
+            <div class="inline-theme-cards">
+              <button type="button" class="theme-chip" data-set-theme="twisty">
+                <span class="swatch swatch-twisty"></span>
+                <span data-i18n="themeTwistyFull">Фирменный Twisty</span>
+              </button>
+              <button type="button" class="theme-chip" data-set-theme="dark">
+                <span class="swatch swatch-dark"></span>
+                <span data-i18n="themeDarkFull">Тёмная (OLED / проектор)</span>
+              </button>
+              <button type="button" class="theme-chip" data-set-theme="light">
+                <span class="swatch swatch-light"></span>
+                <span data-i18n="themeLightFull">Светлая</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTALLATION HUB -->
+    <section class="section" id="install">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="instEyebrow">Быстрый старт · Android 6.0+</span>
+          <h2 data-i18n="instTitle">Установка с любого устройства</h2>
+        </div>
+
+        <div class="install-shell">
+          <div class="tab-bar" role="tablist" aria-label="Способ установки">
+            <button type="button" class="tab-pill active" role="tab" aria-selected="true" data-install-tab="tv" data-i18n="tabTv">📺 ТВ / Проектор</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-install-tab="phone" data-i18n="tabPhone">📱 Телефон → ТВ</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-install-tab="adb" data-i18n="tabAdb">💻 ПК через ADB</button>
+            <button type="button" class="tab-pill" role="tab" aria-selected="false" data-install-tab="auth" data-i18n="tabAuth">🔑 Вход в аккаунты</button>
+          </div>
+
+          <!-- Panel: TV / Projector -->
+          <div class="install-panel active" data-install-panel="tv">
+            <ol class="steps-list">
+              <li data-i18n="tvStep1">Откройте эту страницу в браузере приставки/проектора (TV Bro, BrowseHere, Downloader) или нажмите большую кнопку скачивания ниже.</li>
+              <li data-i18n="tvStep2">Запустите скачанный файл twisty-v*.apk и разрешите установку из этого источника, если Android TV запросит разрешение.</li>
+              <li data-i18n="tvStep3">Дальше скачивать вручную не нужно — Twisty сам проверит новые версии на GitHub и обновится прямо с экрана ТВ.</li>
+            </ol>
+            <div class="install-footer">
+              <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest" rel="noopener">
+                <span data-i18n="ctaDownloadDirect">Скачать актуальный APK</span>
+                <span class="btn-meta js-apk-meta">v1.1.3</span>
+              </a>
+              <div class="url-box">
+                <span class="url-label" data-i18n="urlForDownloader">Адрес для Downloader:</span>
+                <code>haradreamer.github.io/twisty-releases</code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel: Phone -> TV -->
+          <div class="install-panel" data-install-panel="phone">
+            <ol class="steps-list">
+              <li data-i18n="phoneStep1">Скачайте единый универсальный APK (3.6 МБ) прямо на смартфон кнопкой ниже.</li>
+              <li data-i18n="phoneStep2">Передайте файл на приставку или проектор через Send Files to TV, LocalSend или флешку.</li>
+              <li data-i18n="phoneStep3">Откройте APK в файловом менеджере на ТВ и подтвердите установку.</li>
+            </ol>
+            <div class="install-footer">
+              <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest" rel="noopener">
+                <span data-i18n="ctaDownloadPhone">Скачать APK на телефон</span>
+                <span class="btn-meta js-apk-meta">v1.1.3</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Panel: PC via ADB -->
+          <div class="install-panel" data-install-panel="adb">
+            <p class="panel-note" data-i18n="adbNote">
+              Скачайте APK на компьютер и установите по локальной сети (IP-адрес смотрите в настройках сети приставки):
+            </p>
+            <div class="code-card">
+              <pre><code id="adbCode">adb connect 192.168.1.XXX:5555
+adb install -r twisty-v1.1.3.apk</code></pre>
+              <button type="button" class="btn-glass copy-btn" id="copyAdbBtn" data-i18n="copyBtn">Скопировать</button>
+            </div>
+            <div class="install-footer">
+              <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest" rel="noopener">
+                <span data-i18n="ctaDownloadPc">Скачать APK для ADB</span>
+                <span class="btn-meta js-apk-meta">v1.1.3</span>
+              </a>
+              <span class="sha-chip" id="shaDisplay">SHA-256 проверяется при обновлении</span>
+            </div>
+          </div>
+
+          <!-- Panel: Auth -->
+          <div class="install-panel" data-install-panel="auth">
+            <p class="panel-note" data-i18n="authIntro">
+              Для старта достаточно подключить любой один сервис — второй всегда можно добавить позже в Настройках → Аккаунты.
+            </p>
+            <div class="auth-columns">
+              <div class="auth-box">
+                <h4><span class="tag tag-boosty">Boosty</span></h4>
+                <ul>
+                  <li data-i18n="authB1"><strong>Логин / Email / Google на ТВ</strong> — встроенный WebView с плавным виртуальным курсором 60 fps для пульта и автопаузой при вводе текста.</li>
+                  <li data-i18n="authB2"><strong>По номеру телефона (SMS)</strong> — для аккаунтов с привязанным номером.</li>
+                </ul>
+              </div>
+              <div class="auth-box">
+                <h4><span class="tag tag-twitch">Twitch</span></h4>
+                <ul>
+                  <li data-i18n="authT1"><strong>QR-код (рекомендуется)</strong> — отсканируйте с телефона и подтвердите вход за 5 секунд (Device Code Flow).</li>
+                  <li data-i18n="authT2"><strong>Логин и пароль</strong> — альтернативный вход прямо на устройстве.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TV REMOTE CONTROLS -->
+    <section class="section" id="remote">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="remEyebrow">Без мышки и костылей</span>
+          <h2 data-i18n="remTitle">Управление с обычного пульта</h2>
+        </div>
+
+        <div class="remote-grid">
+          <div class="card">
+            <h3 data-i18n="remUiTitle">Навигация и лента</h3>
+            <dl class="key-list">
+              <div class="key-row">
+                <dt><kbd>↑</kbd><kbd>↓</kbd><kbd>←</kbd><kbd>→</kbd></dt>
+                <dd data-i18n="kArrows">Перемещение по карточкам, рядам и шторке настроек</dd>
+              </div>
+              <div class="key-row">
+                <dt><kbd>OK</kbd></dt>
+                <dd data-i18n="kOk">Открыть видео, прямой эфир или страницу автора</dd>
+              </div>
+              <div class="key-row">
+                <dt><kbd data-i18n="kHoldOkKey">Удержание OK</kbd></dt>
+                <dd data-i18n="kHoldOk">Контекстное меню: Автор · Избранное ★ · Похожие по тегам</dd>
+              </div>
+              <div class="key-row">
+                <dt><kbd data-i18n="kBackKey">Назад ×2</kbd></dt>
+                <dd data-i18n="kBack">Возврат с сохранением фокуса; двойное нажатие на Главной — выход</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card">
+            <h3 data-i18n="remPlayerTitle">Во время видео</h3>
+            <dl class="key-list">
+              <div class="key-row">
+                <dt><kbd>OK</kbd> / <kbd>⏯</kbd></dt>
+                <dd data-i18n="kpPlay">Пауза и возобновление воспроизведения</dd>
+              </div>
+              <div class="key-row">
+                <dt><kbd>←</kbd> / <kbd>→</kbd></dt>
+                <dd data-i18n="kpSeek">Перемотка ±10 секунд (удержание ускоряет шаг)</dd>
+              </div>
+              <div class="key-row">
+                <dt><kbd>↑</kbd> / <kbd>↓</kbd> / <kbd data-i18n="kMenuKey">Меню</kbd></dt>
+                <dd data-i18n="kpMenu">Панель плеера: качество, скорость, аудио, субтитры, чат Twitch</dd>
+              </div>
+              <div class="key-row">
+                <dt><kbd data-i18n="kBackSingle">Назад</kbd></dt>
+                <dd data-i18n="kpBack">Скрыть панель управления или выйти из плеера</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE CHANGELOG FROM GITHUB -->
+    <section class="section" id="changelog">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="eyebrow" data-i18n="clEyebrow">Живые релизы с GitHub</span>
+            <h2 data-i18n="clTitle">Последние обновления</h2>
+          </div>
+          <a class="btn-glass" href="https://github.com/Haradreamer/twisty-releases/releases" target="_blank" rel="noopener" data-i18n="clAll">Все релизы →</a>
+        </div>
+
+        <div class="releases-grid" id="releasesGrid">
+          <!-- Static fallback; automatically refreshed with latest GitHub Releases via app.js -->
+          <article class="card release-card">
+            <div class="release-top">
+              <span class="release-tag">v1.1.3</span>
+              <span class="release-date">29.12.2026</span>
+            </div>
+            <ul>
+              <li>Актуальная релизная сборка Twisty для Android TV с исправлениями стабильности и плавности интерфейса.</li>
+            </ul>
+            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/tag/v1.1.3" target="_blank" rel="noopener">twisty-v1.1.3.apk →</a>
+          </article>
+
+          <article class="card release-card">
+            <div class="release-top">
+              <span class="release-tag">v1.1.2</span>
+              <span class="release-date">29.12.2026</span>
+            </div>
+            <ul>
+              <li>Устранено дрожание сетки на ±1 px при дробных масштабах интерфейса (86% S, 115% L) и нестандартных DPI.</li>
+              <li>Плавная фоновая индексация пакетами на Главной и стриминг в реальном времени при открытом поиске.</li>
+            </ul>
+            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/tag/v1.1.2" target="_blank" rel="noopener">twisty-v1.1.2.apk →</a>
+          </article>
+
+          <article class="card release-card">
+            <div class="release-top">
+              <span class="release-tag">v1.1.0</span>
+              <span class="release-date">29.12.2026</span>
+            </div>
+            <ul>
+              <li>Полный глобальный поиск по всем страницам всех подписанных каналов.</li>
+              <li>Избранное (★) и контекстное меню по удержанию OK: страница автора, избранное, похожие видео по тегам.</li>
+            </ul>
+            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/tag/v1.1.0" target="_blank" rel="noopener">twisty-v1.1.0.apk →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="faqEyebrow">Частые вопросы</span>
+          <h2 data-i18n="faqTitle">Ответы перед установкой</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="q1">Это официальное приложение Boosty или Twitch?</summary>
+            <p data-i18n="a1">Нет. Twisty — независимый неофициальный клиент для Android TV. Для просмотра платных публикаций Boosty требуется активная подписка в вашем аккаунте.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q2">Подойдёт ли для моей ТВ-приставки или проектора?</summary>
+            <p data-i18n="a2">Да — подходит любое устройство на Android TV / Google TV / AOSP с Android 6.0 (API 23) и выше. APK единый (universal, ~3.6 МБ), интерфейс адаптируется под 720p, 1080p, 4K и разные DPI (масштаб S / M / L в настройках).</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q3">Безопасны ли сборки и как проверяются обновления?</summary>
+            <p data-i18n="a3">Все релизные сборки подписаны единым ключом разработчика (пакет ru.twisty.tv) и публикуются только в официальном репозитории Haradreamer/twisty-releases и теме на 4PDA. Встроенный загрузчик сверяет размер файла и контрольную сумму SHA-256 перед установкой.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q4">Можно ли смотреть через Vimu Media Player или другой внешний плеер?</summary>
+            <p data-i18n="a4">Да. В Настройках → Воспроизведение → Плеер выберите установленный внешний плеер (Vimu, MX Player, VLC и др.). Twisty передаст выбранное качество потока и сохранит позицию просмотра после возврата.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q5">Куда писать о багах и идеях?</summary>
+            <p data-i18n="a5">На GitHub Issues (есть готовые формы баг-репорта и предложений) или в профильную тему на 4PDA — ссылки есть в шапке и подвале страницы.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Twisty</strong> · <span>ru.twisty.tv</span> · <span data-i18n="footerNote">Неофициальный клиент Boosty и Twitch для Android TV</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Haradreamer/twisty-releases/releases" target="_blank" rel="noopener">GitHub Releases</a>
+        <a href="https://github.com/Haradreamer/twisty-releases/issues" target="_blank" rel="noopener">Issues</a>
+        <a href="https://4pda.to/forum/index.php?showtopic=1132767" target="_blank" rel="noopener">4PDA</a>
+        <a href="https://github.com/Haradreamer/twisty-releases/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Quick-Download Bar (hidden on TV & Desktop) -->
+  <div class="mobile-dock" id="mobileDock" aria-hidden="true">
+    <a class="btn-primary mobile-dock-dl js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest" rel="noopener">
+      <span data-i18n="ctaDownload">Скачать APK</span>
+      <span class="btn-meta js-apk-meta">v1.1.3</span>
+    </a>
+    <a class="btn-glass mobile-dock-4pda" href="https://4pda.to/forum/index.php?showtopic=1132767" target="_blank" rel="noopener">4PDA</a>
+  </div>
+
+  <!-- Fullscreen Lightbox for Screenshots (TV/PC/Phone friendly) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр скриншота" hidden>
+    <div class="lightbox-bar">
+      <span class="lightbox-caption" id="lightboxCaption">Главный экран</span>
+      <div class="lightbox-actions">
+        <button type="button" class="btn-glass lb-btn" id="lbPrev" aria-label="Предыдущий">←</button>
+        <button type="button" class="btn-glass lb-btn" id="lbNext" aria-label="Следующий">→</button>
+        <button type="button" class="btn-glass lb-btn" id="lbClose" aria-label="Закрыть">✕</button>
+      </div>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="assets/screen-home.jpg" alt="" />
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

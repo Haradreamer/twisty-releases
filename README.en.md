@@ -19,13 +19,15 @@ Subscriptions, live streams, live chat, favorites, and full global search — bu
 </p>
 
 <p>
+  <a href="https://haradreamer.github.io/twisty-releases/"><strong>🌐 Project Website</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/Haradreamer/twisty-releases/releases/latest"><strong>📥 Download APK</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://4pda.to/forum/index.php?showtopic=1132767"><strong>4PDA</strong></a>
   &nbsp;·&nbsp;
   <a href="#-features">Features</a>
   &nbsp;·&nbsp;
   <a href="#-installation">Installation</a>
-  &nbsp;·&nbsp;
-  <a href="#-remote-controls">Controls</a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a>
   &nbsp;·&nbsp;

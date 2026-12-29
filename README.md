@@ -19,15 +19,15 @@
 </p>
 
 <p>
+  <a href="https://haradreamer.github.io/twisty-releases/"><strong>🌐 Сайт проекта</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/Haradreamer/twisty-releases/releases/latest"><strong>📥 Скачать APK</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://4pda.to/forum/index.php?showtopic=1132767"><strong>4PDA</strong></a>
   &nbsp;·&nbsp;
   <a href="#-возможности">Возможности</a>
   &nbsp;·&nbsp;
   <a href="#-установка">Установка</a>
-  &nbsp;·&nbsp;
-  <a href="#-вход-в-аккаунты">Авторизация</a>
-  &nbsp;·&nbsp;
-  <a href="#-управление-с-пульта">Пульт</a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">История изменений</a>
   &nbsp;·&nbsp;

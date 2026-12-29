@@ -1,0 +1,60 @@
+{
+  "tag": "v1.2.0",
+  "version": "1.2.0",
+  "name": "Twisty v1.2.0",
+  "published_at": "2026-12-29T15:51:02Z",
+  "date_ru": "29.12.2026",
+  "apk_name": "twisty-v1.2.0.apk",
+  "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.2.0/twisty-v1.2.0.apk",
+  "latest_url": "https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk",
+  "size_bytes": 3809613,
+  "size_mb": "3.63",
+  "sha256": "fd1929e077a5c9771804d0223ea5b150a19380d0e95134d0c730c866229a9c4e",
+  "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.2.0",
+  "releases": [
+    {
+      "tag": "v1.2.0",
+      "name": "Twisty v1.2.0",
+      "published_at": "2026-12-29T15:51:02Z",
+      "date_ru": "29.12.2026",
+      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.2.0",
+      "apk_name": "twisty-v1.2.0.apk",
+      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.2.0/twisty-v1.2.0.apk",
+      "size_bytes": 3809613,
+      "bullets": [
+        "Живой чат на стримах Boosty: подключён реальный чат Boosty (Centrifuge WebSocket + HTTP-история и polling-фолбек каждые 5с) в тех же 3 режимах (Выкл / Поверх / Отдельное окно), с оранжевым оформлением Boosty, бейджами «Автор» и «Модератор» и обработкой модерации/удаления сообщений.",
+        "Heartbeat зрителя на стримах Boosty: отправка PUT v1/blog/{blog}/video_stream/heartbeat/viewer раз в 30 секунд и ?stop=true при паузе/выходе.",
+        "Серверная синхронизация таймкодов Boosty: позиция просмотра отправляется обратно на сервер Boosty (PUT v1/viewstat/video/{id}/timecode/) раз в 10 секунд и мгновенно при паузе/выходе/завершении — можно продолжить с того же места на boosty.to или другом ТВ.",
+        "Гибридный глобальный поиск: добавлен быстрый серверный поиск Boosty ("
+      ]
+    },
+    {
+      "tag": "v1.1.3",
+      "name": "Twisty v1.1.3",
+      "published_at": "2026-12-29T14:33:27Z",
+      "date_ru": "29.12.2026",
+      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.1.3",
+      "apk_name": "twisty-v1.1.3.apk",
+      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.1.3/twisty-v1.1.3.apk",
+      "size_bytes": 3803208,
+      "bullets": [
+        "Единый стиль выделения кнопок в проигрывателе: все кнопки управления плеером (Play/Pause, перемотка, «Скорость», «Чат», «Качество», «Звук», «Субтитры») и пункты боковых панелей (SidePanel) теперь выделяются приподнятой подложкой с тенью и фирменной 2dp-обводкой в стиле применённой темы (градиент Twisty, светлая в Тёмной, графитовая в Светлой).",
+        "Индикатор активного качества потока: в меню выбора качества добавлен зелёный кружок напротив реально воспроизводимого разрешения потока — в том числе при выбранном режиме «Авто» индикатор в реальном времени показывает, какой поток сейчас играет."
+      ]
+    },
+    {
+      "tag": "v1.1.2",
+      "name": "Twisty v1.1.2",
+      "published_at": "2026-12-29T13:16:16Z",
+      "date_ru": "29.12.2026",
+      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.1.2",
+      "apk_name": "twisty-v1.1.2.apk",
+      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.1.2/twisty-v1.1.2.apk",
+      "size_bytes": 3786839,
+      "bullets": [
+        "Устранено дрожание сетки на ±1 пиксель при дробных масштабах интерфейса (86% S, 115% L) и нестандартных DPI: округлены целевые отступы BringIntoViewSpec через oundToPx() и добавлена мёртвая зона 2px (HomeScreen, FocusScroll), что полностью убрало 60fps-осцилляцию скролла и лишнюю нагрузку на GC.",
+        "Плавная фоновая индексация: на главном экране результаты индексации объединяются пакетами по завершении канала, а при открытом поиске/похожих — по-прежнему стримятся в реальном времени после каждой страницы."
+      ]
+    }
+  ]
+}

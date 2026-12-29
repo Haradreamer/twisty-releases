@@ -427,7 +427,7 @@ adb install -r twisty-v1.3.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
             </div>
             <ul>
               <li>Twitch 1080p в РФ (ReYohoho master-playlist прокси): проксируется только M3U8-манифест (без проксирования видео-трафика и токенов), быстрый таймаут 3–5с и автоматический фолбэк на прямой Twitch (embed → frontpage → popout → site), настройка «1080p РФ» в Настройках.</li>
-              <li>Усиленный AdBlock + Low-Latency HLS для Twitch: вырезание udio_only из видео-мастера, снижение #EXT-X-TARGETDURATION до 2с (~6с задержка без просадок ABR), фильтрация #EXT-X-CUE-OUT / #EXT-X-CUE-OUT-CONT, #EXT-X-MAP в рекламных блоках и Adform| / DCM| / числовых ad-ID.</li>
+              <li>Усиленный AdBlock + Low-Latency HLS для Twitch: вырезание audio_only из видео-мастера, снижение #EXT-X-TARGETDURATION до 2с (~6с задержка без просадок ABR), фильтрация #EXT-X-CUE-OUT / #EXT-X-CUE-OUT-CONT, #EXT-X-MAP в рекламных блоках и Adform| / DCM| / числовых ad-ID.</li>
               <li>Апгрейд чата Twitch: история последних 35 сообщений через Robotty при входе, нативные Twitch-эмоуты + 7TV / BTTV / FFZ, бейджи Автор/Мод, выбор размера шрифта S / M / L в Настройках и дедупликация по IRC id.</li>
               <li>Auto Frame Rate (AFR): автоматический подбор частоты HDMI-экрана под FPS видео с приоритетом плавного кратного режима (например, 60 Гц для 29.97 fps) и чистым сбросом при выходе.</li>
             </ul>
@@ -440,10 +440,10 @@ adb install -r twisty-v1.3.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               <span class="release-date">29.12.2026</span>
             </div>
             <ul>
-              <li>Живой чат на стримах Boosty: подключён реальный чат Boosty (Centrifuge WebSocket + HTTP-история и polling-фолбек каждые 5с) в тех же 3 режимах (Выкл / Поверх / Отдельное окно), с оранжевым оформлением Boosty, бейджами «Автор» и «Модератор» и обработкой модерации/удаления сообщений.</li>
+              <li>Живой чат на стримах Boosty: подключён реальный чат Boosty (Centrifuge WebSocket + HTTP-история и polling-фолбэк каждые 5с) в тех же 3 режимах (Выкл / Поверх / Отдельное окно), с оранжевым оформлением Boosty, бейджами «Автор» и «Модератор» и обработкой модерации/удаления сообщений.</li>
               <li>Heartbeat зрителя на стримах Boosty: отправка PUT v1/blog/{blog}/video_stream/heartbeat/viewer раз в 30 секунд и ?stop=true при паузе/выходе.</li>
               <li>Серверная синхронизация таймкодов Boosty: позиция просмотра отправляется обратно на сервер Boosty (PUT v1/viewstat/video/{id}/timecode/) раз в 10 секунд и мгновенно при паузе/выходе/завершении — можно продолжить с того же места на boosty.to или другом ТВ.</li>
-              <li>Гибридный глобальный поиск: добавлен быстрый серверный поиск Boosty (</li>
+              <li>Гибридный глобальный поиск: добавлен быстрый серверный поиск Boosty (v1/search/feed/post/) параллельно с полным локальным индексом — глубокий архив находится за ~300 мс ещё до окончания индексации.</li>
             </ul>
             <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.2.0/twisty-v1.2.0.apk" target="_blank" rel="noopener">twisty-v1.2.0.apk →</a>
           </article>

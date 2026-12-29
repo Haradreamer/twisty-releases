@@ -101,7 +101,7 @@
         <div class="hero-copy">
           <div class="release-pill" id="releasePill">
             <span class="live-dot" aria-hidden="true"></span>
-            <span id="heroVersionText"><!-- AUTO-SYNC:HERO-PILL:START -->v1.2.0 · 3.63 МБ · Android TV 6.0+<!-- AUTO-SYNC:HERO-PILL:END --></span>
+            <span id="heroVersionText"><!-- AUTO-SYNC:HERO-PILL:START -->v1.3.0 · 3.66 МБ · Android TV 6.0+<!-- AUTO-SYNC:HERO-PILL:END --></span>
           </div>
 
           <h1 class="hero-title" data-i18n="heroTitle">
@@ -120,7 +120,7 @@
               </svg>
               <span>
                 <span data-i18n="ctaDownload">Скачать APK</span>
-                <span class="btn-meta js-apk-meta">v1.2.0</span>
+                <span class="btn-meta js-apk-meta">v1.3.0</span>
               </span>
             </a>
 
@@ -281,7 +281,7 @@
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadDirect">Скачать актуальный APK</span>
-                <span class="btn-meta js-apk-meta">v1.2.0</span>
+                <span class="btn-meta js-apk-meta">v1.3.0</span>
               </a>
               <div class="url-box">
                 <span class="url-label" data-i18n="urlForDownloader">Прямая ссылка для Downloader:</span>
@@ -300,7 +300,7 @@
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadPhone">Скачать APK на телефон</span>
-                <span class="btn-meta js-apk-meta">v1.2.0</span>
+                <span class="btn-meta js-apk-meta">v1.3.0</span>
               </a>
             </div>
           </div>
@@ -312,13 +312,13 @@
             </p>
             <div class="code-card">
               <pre><code id="adbCode"><!-- AUTO-SYNC:ADB:START -->adb connect 192.168.1.XXX:5555
-adb install -r twisty-v1.2.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
+adb install -r twisty-v1.3.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               <button type="button" class="btn-glass copy-btn" id="copyAdbBtn" data-i18n="copyBtn">Скопировать</button>
             </div>
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadPc">Скачать APK для ADB</span>
-                <span class="btn-meta js-apk-meta">v1.2.0</span>
+                <span class="btn-meta js-apk-meta">v1.3.0</span>
               </a>
               <span class="sha-chip" id="shaDisplay">SHA-256 проверяется при обновлении</span>
             </div>
@@ -420,6 +420,20 @@ adb install -r twisty-v1.2.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
         <div class="releases-grid" id="releasesGrid"><!-- AUTO-SYNC:RELEASES:START -->
           <article class="card release-card">
             <div class="release-top">
+              <span class="release-tag">v1.3.0</span>
+              <span class="release-date">29.12.2026</span>
+            </div>
+            <ul>
+              <li>Twitch 1080p в РФ (ReYohoho master-playlist прокси): проксируется только M3U8-манифест (без проксирования видео-трафика и токенов), быстрый таймаут 3–5с и автоматический фолбэк на прямой Twitch (embed → frontpage → popout → site), настройка «1080p РФ» в Настройках.</li>
+              <li>Усиленный AdBlock + Low-Latency HLS для Twitch: вырезание udio_only из видео-мастера, снижение #EXT-X-TARGETDURATION до 2с (~6с задержка без просадок ABR), фильтрация #EXT-X-CUE-OUT / #EXT-X-CUE-OUT-CONT, #EXT-X-MAP в рекламных блоках и Adform| / DCM| / числовых ad-ID.</li>
+              <li>Апгрейд чата Twitch: история последних 35 сообщений через Robotty при входе, нативные Twitch-эмоуты + 7TV / BTTV / FFZ, бейджи Автор/Мод, выбор размера шрифта S / M / L в Настройках и дедупликация по IRC id.</li>
+              <li>Auto Frame Rate (AFR): автоматический подбор частоты HDMI-экрана под FPS видео с приоритетом плавного кратного режима (например, 60 Гц для 29.97 fps) и чистым сбросом при выходе.</li>
+            </ul>
+            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.3.0/twisty-v1.3.0.apk" target="_blank" rel="noopener">twisty-v1.3.0.apk →</a>
+          </article>
+
+          <article class="card release-card">
+            <div class="release-top">
               <span class="release-tag">v1.2.0</span>
               <span class="release-date">29.12.2026</span>
             </div>
@@ -442,18 +456,6 @@ adb install -r twisty-v1.2.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               <li>Индикатор активного качества потока: в меню выбора качества добавлен зелёный кружок напротив реально воспроизводимого разрешения потока — в том числе при выбранном режиме «Авто» индикатор в реальном времени показывает, какой поток сейчас играет.</li>
             </ul>
             <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.1.3/twisty-v1.1.3.apk" target="_blank" rel="noopener">twisty-v1.1.3.apk →</a>
-          </article>
-
-          <article class="card release-card">
-            <div class="release-top">
-              <span class="release-tag">v1.1.2</span>
-              <span class="release-date">29.12.2026</span>
-            </div>
-            <ul>
-              <li>Устранено дрожание сетки на ±1 пиксель при дробных масштабах интерфейса (86% S, 115% L) и нестандартных DPI: округлены целевые отступы BringIntoViewSpec через oundToPx() и добавлена мёртвая зона 2px (HomeScreen, FocusScroll), что полностью убрало 60fps-осцилляцию скролла и лишнюю нагрузку на GC.</li>
-              <li>Плавная фоновая индексация: на главном экране результаты индексации объединяются пакетами по завершении канала, а при открытом поиске/похожих — по-прежнему стримятся в реальном времени после каждой страницы.</li>
-            </ul>
-            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.1.2/twisty-v1.1.2.apk" target="_blank" rel="noopener">twisty-v1.1.2.apk →</a>
           </article>
         <!-- AUTO-SYNC:RELEASES:END --></div>
       </div>
@@ -516,7 +518,7 @@ adb install -r twisty-v1.2.0.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
   <div class="mobile-dock" id="mobileDock" aria-hidden="true">
     <a class="btn-primary mobile-dock-dl js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
       <span data-i18n="ctaDownload">Скачать APK</span>
-      <span class="btn-meta js-apk-meta">v1.2.0</span>
+      <span class="btn-meta js-apk-meta">v1.3.0</span>
     </a>
     <a class="btn-glass mobile-dock-4pda" href="https://4pda.to/forum/index.php?showtopic=1132767" target="_blank" rel="noopener">4PDA</a>
   </div>

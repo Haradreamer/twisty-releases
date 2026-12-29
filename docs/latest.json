@@ -1,17 +1,33 @@
 {
-  "tag": "v1.2.0",
-  "version": "1.2.0",
-  "name": "Twisty v1.2.0",
-  "published_at": "2026-12-29T15:51:02Z",
+  "tag": "v1.3.0",
+  "version": "1.3.0",
+  "name": "Twisty v1.3.0",
+  "published_at": "2026-12-29T16:35:05Z",
   "date_ru": "29.12.2026",
-  "apk_name": "twisty-v1.2.0.apk",
-  "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.2.0/twisty-v1.2.0.apk",
+  "apk_name": "twisty-v1.3.0.apk",
+  "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.3.0/twisty-v1.3.0.apk",
   "latest_url": "https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk",
-  "size_bytes": 3809613,
-  "size_mb": "3.63",
-  "sha256": "fd1929e077a5c9771804d0223ea5b150a19380d0e95134d0c730c866229a9c4e",
-  "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.2.0",
+  "size_bytes": 3836158,
+  "size_mb": "3.66",
+  "sha256": "aef3091cc62be09a00075316f98efd0c344315732a31aa082fdc424090adeb92",
+  "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.3.0",
   "releases": [
+    {
+      "tag": "v1.3.0",
+      "name": "Twisty v1.3.0",
+      "published_at": "2026-12-29T16:35:05Z",
+      "date_ru": "29.12.2026",
+      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.3.0",
+      "apk_name": "twisty-v1.3.0.apk",
+      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.3.0/twisty-v1.3.0.apk",
+      "size_bytes": 3836158,
+      "bullets": [
+        "Twitch 1080p в РФ (ReYohoho master-playlist прокси): проксируется только M3U8-манифест (без проксирования видео-трафика и токенов), быстрый таймаут 3–5с и автоматический фолбэк на прямой Twitch (embed → frontpage → popout → site), настройка «1080p РФ» в Настройках.",
+        "Усиленный AdBlock + Low-Latency HLS для Twitch: вырезание \u0007udio_only из видео-мастера, снижение #EXT-X-TARGETDURATION до 2с (~6с задержка без просадок ABR), фильтрация #EXT-X-CUE-OUT / #EXT-X-CUE-OUT-CONT, #EXT-X-MAP в рекламных блоках и Adform| / DCM| / числовых ad-ID.",
+        "Апгрейд чата Twitch: история последних 35 сообщений через Robotty при входе, нативные Twitch-эмоуты + 7TV / BTTV / FFZ, бейджи Автор/Мод, выбор размера шрифта S / M / L в Настройках и дедупликация по IRC id.",
+        "Auto Frame Rate (AFR): автоматический подбор частоты HDMI-экрана под FPS видео с приоритетом плавного кратного режима (например, 60 Гц для 29.97 fps) и чистым сбросом при выходе."
+      ]
+    },
     {
       "tag": "v1.2.0",
       "name": "Twisty v1.2.0",
@@ -40,20 +56,6 @@
       "bullets": [
         "Единый стиль выделения кнопок в проигрывателе: все кнопки управления плеером (Play/Pause, перемотка, «Скорость», «Чат», «Качество», «Звук», «Субтитры») и пункты боковых панелей (SidePanel) теперь выделяются приподнятой подложкой с тенью и фирменной 2dp-обводкой в стиле применённой темы (градиент Twisty, светлая в Тёмной, графитовая в Светлой).",
         "Индикатор активного качества потока: в меню выбора качества добавлен зелёный кружок напротив реально воспроизводимого разрешения потока — в том числе при выбранном режиме «Авто» индикатор в реальном времени показывает, какой поток сейчас играет."
-      ]
-    },
-    {
-      "tag": "v1.1.2",
-      "name": "Twisty v1.1.2",
-      "published_at": "2026-12-29T13:16:16Z",
-      "date_ru": "29.12.2026",
-      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.1.2",
-      "apk_name": "twisty-v1.1.2.apk",
-      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.1.2/twisty-v1.1.2.apk",
-      "size_bytes": 3786839,
-      "bullets": [
-        "Устранено дрожание сетки на ±1 пиксель при дробных масштабах интерфейса (86% S, 115% L) и нестандартных DPI: округлены целевые отступы BringIntoViewSpec через oundToPx() и добавлена мёртвая зона 2px (HomeScreen, FocusScroll), что полностью убрало 60fps-осцилляцию скролла и лишнюю нагрузку на GC.",
-        "Плавная фоновая индексация: на главном экране результаты индексации объединяются пакетами по завершении канала, а при открытом поиске/похожих — по-прежнему стримятся в реальном времени после каждой страницы."
       ]
     }
   ]

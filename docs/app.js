@@ -36,8 +36,11 @@
       featTitle: 'Сделано специально для ТВ и проекторов',
       f1Title: 'Boosty и Twitch — вместе или по отдельности',
       f1Text: 'Оставьте в настройках оба сервиса сразу, только Boosty или только Twitch. Приложение запоминает место просмотра прямо в аккаунте Boosty, обновляет обложки активных стримов каждые 5 минут и показывает в углу экрана уведомление, когда автор выходит в эфир.',
+      modeBoostyHint: 'Режим Boosty: только ваши подписки, записи, прямые эфиры и чат Boosty — без лишних элементов.',
+      modeTwitchHint: 'Режим Twitch: отслеживаемые стримы в 1080p, меньше рекламы и живой чат со смайлами 7TV/BTTV/FFZ.',
+      modeTwistyHint: 'Объединённый режим: подписки и записи Boosty + прямые эфиры Twitch на одном экране.',
       f2Title: 'Удобный плеер, живые чаты и внешние плееры',
-      f2Text: 'Twitch в 1080p в России, меньше рекламы на стримах, живые чаты для Twitch (с историей сообщений, смайлами 7TV/BTTV/FFZ и размером шрифта S/M/L) и Boosty. Автоподстройка частоты экрана для плавной картинки, таймер сна 15–90 мин и поддержка Vimu, MX Player, VLC.',
+      f2Text: 'Умный подбор качества под ваш телевизор или 4K/Full HD проектор, Twitch в 1080p в России и меньше рекламы. Живые чаты для Twitch (история сообщений, смайлы 7TV/BTTV/FFZ, шрифт S/M/L) и Boosty, плавная авточастота экрана, таймер сна 15–90 мин и стабильный запуск в Vimu, MX Player, VLC, Nova.',
       f3Title: 'Поиск по всем видео, голос и Избранное',
       f3Text: 'Находит любые ролики из ваших подписок и активные стримы за доли секунды, поддерживает голосовой ввод с пульта. Удерживайте OK на карточке видео, чтобы открыть канал автора, сохранить ролик в Избранное или найти похожие.',
       f4Title: '3 темы оформления, масштаб под любой экран и автообновление',
@@ -51,13 +54,14 @@
       tvStep1: 'Откройте эту страницу в браузере приставки/проектора (TV Bro, BrowseHere, Downloader) или нажмите большую кнопку скачивания ниже.',
       tvStep2: 'Запустите скачанный файл twisty-v*.apk и разрешите установку из этого источника, если Android TV запросит разрешение.',
       tvStep3: 'Дальше скачивать вручную не нужно — Twisty сам проверит новые версии на GitHub и обновится прямо с экрана ТВ.',
-      urlForDownloader: 'Адрес для Downloader:',
-      phoneStep1: 'Скачайте единый универсальный APK (~3.6 МБ) прямо на смартфон кнопкой ниже.',
+      urlForDownloader: 'Прямая ссылка для Downloader:',
+      phoneStep1: 'Скачайте единый APK (~3.7 МБ) прямо на смартфон кнопкой ниже.',
       phoneStep2: 'Передайте файл на приставку или проектор через Send Files to TV, LocalSend или флешку.',
       phoneStep3: 'Откройте APK в файловом менеджере на ТВ и подтвердите установку.',
       adbNote: 'Скачайте APK на компьютер и установите по локальной сети (IP-адрес смотрите в настройках сети приставки):',
       copyBtn: 'Скопировать',
       copiedBtn: 'Скопировано ✓',
+      verifyNote: 'Подлинность файла проверяется автоматически',
       authIntro: 'Для старта достаточно подключить любой один сервис — второй всегда можно добавить позже в Настройках → Аккаунты.',
       authB1: '<strong>Логин / Email / Google на ТВ</strong> — вход прямо на экране телевизора с удобным курсором для пульта.',
       authB2: '<strong>По номеру телефона (SMS)</strong> — для аккаунтов с привязанным номером.',
@@ -128,8 +132,11 @@
       featTitle: 'Designed for TVs and projectors',
       f1Title: 'Boosty & Twitch — combined or standalone',
       f1Text: 'Use both services together, Boosty only, or Twitch only. Watch progress syncs with your Boosty account across devices, live stream thumbnails refresh every 5 minutes, and a subtle corner alert pops up when a creator goes live.',
+      modeBoostyHint: 'Boosty mode: your subscriptions, videos, live streams, and Boosty live chat — clean and focused.',
+      modeTwitchHint: 'Twitch mode: followed live streams in 1080p, fewer ads, and live chat with 7TV/BTTV/FFZ emotes.',
+      modeTwistyHint: 'Combined mode: Boosty subscriptions & videos + live Twitch streams together on one screen.',
       f2Title: 'Smooth Player, Live Chats & External Players',
-      f2Text: 'Twitch 1080p mode for Russia, fewer stream ads, live chat for Twitch (recent history, 7TV/BTTV/FFZ emotes, S/M/L font) and Boosty. Auto Frame Rate for smooth playback, 15–90 min sleep timer, and Vimu / MX Player / VLC support.',
+      f2Text: 'Smart quality matching for your TV or 4K/Full HD projector, Twitch 1080p mode for Russia, and fewer ads. Live chats for Twitch (recent history, 7TV/BTTV/FFZ emotes, S/M/L font) and Boosty, Auto Frame Rate, 15–90 min sleep timer, and Vimu / MX Player / VLC / Nova support.',
       f3Title: 'Fast Search, Voice & Favorites',
       f3Text: 'Find any video from your subscriptions or live streams in a split second, plus voice search from your remote. Hold OK on any video to open the creator page, save to Favorites, or browse similar videos.',
       f4Title: '3 Themes, Flexible Scaling & In-App Updates',
@@ -143,18 +150,19 @@
       tvStep1: 'Open this page in your TV/projector browser (TV Bro, BrowseHere, Downloader) or click the big download button below.',
       tvStep2: 'Open the downloaded twisty-v*.apk file and allow installation from this source if Android TV prompts.',
       tvStep3: 'No manual updates needed afterwards — Twisty checks GitHub Releases and updates directly on your TV.',
-      urlForDownloader: 'URL for Downloader:',
-      phoneStep1: 'Download the single universal APK (~3.6 MB) directly to your phone below.',
+      urlForDownloader: 'Direct link for Downloader:',
+      phoneStep1: 'Download the single APK (~3.7 MB) directly to your phone below.',
       phoneStep2: 'Send the file to your TV box or projector via Send Files to TV, LocalSend, or USB drive.',
       phoneStep3: 'Open the APK in a TV file manager and confirm installation.',
       adbNote: 'Download the APK to your computer and install over your local network (check your TV box IP in network settings):',
       copyBtn: 'Copy',
       copiedBtn: 'Copied ✓',
+      verifyNote: 'File integrity is verified automatically',
       authIntro: 'Connecting just one service is enough to start — you can add the second anytime in Settings → Accounts.',
-      authB1: '<strong>Login / Email / Google on TV</strong> — built-in WebView with a smooth 60 fps virtual remote cursor and auto-pause while typing.',
+      authB1: '<strong>Login / Email / Google on TV</strong> — sign in right on your TV screen with a smooth on-screen cursor for your remote.',
       authB2: '<strong>Phone number (SMS)</strong> — for Boosty accounts with a linked phone number.',
-      authT1: '<strong>QR Code (Recommended)</strong> — scan with your phone and confirm in 5 seconds (Device Code Flow).',
-      authT2: '<strong>Username & password</strong> — alternative sign-in directly on the TV.',
+      authT1: '<strong>QR Code (Recommended)</strong> — scan with your phone and confirm sign-in in a couple of seconds.',
+      authT2: '<strong>Username & password</strong> — alternative sign-in directly on your TV.',
       remEyebrow: 'Zero mouse required',
       remTitle: 'Native TV remote controls',
       remUiTitle: 'Browsing & Feed',
@@ -178,16 +186,16 @@
       faqTitle: 'Good to know before installing',
       q1: 'Is this an official Boosty or Twitch app?',
       a1: 'No. Twisty is an independent unofficial Android TV client. Viewing paid Boosty posts requires an active subscription on your account.',
-      q2: 'Will it run on my Android TV box or projector?',
-      a2: 'Yes — any Android TV / Google TV / AOSP device running Android 6.0 (API 23) or higher. One universal APK (~3.6 MB) with 720p/1080p/4K and S/M/L UI scaling.',
-      q3: 'Are builds signed and how are updates verified?',
-      a3: 'Every release is signed with the same developer release key (ru.twisty.tv) and published exclusively on Haradreamer/twisty-releases and 4PDA. The in-app updater checks file size and SHA-256 checksum before installing.',
+      q2: 'Will it run on my TV box or projector?',
+      a2: 'Yes — any Android TV / Google TV / Android 6.0+ device or projector. One APK (~3.7 MB) works across devices, and you can adjust the interface size (S / M / L) in Settings.',
+      q3: 'Are builds safe and how are updates checked?',
+      a3: 'Every release is signed with the same developer key and published only on GitHub and 4PDA. Before installing an update, the app checks that the file downloaded completely and has not been altered.',
       q4: 'Can I use Vimu Media Player or another external player?',
-      a4: 'Yes. Go to Settings → Playback → Player and pick any installed external player (Vimu, MX Player, VLC, etc.). Twisty passes the chosen quality and syncs watch progress on return.',
+      a4: 'Yes. Go to Settings → Playback → Player and pick any installed external player (Vimu, MX Player, VLC, Nova, etc.). Twisty picks a compatible resolution and remembers where you stopped.',
       q5: 'Where can I report bugs or suggest features?',
-      a5: 'Open an issue on GitHub (structured templates available) or post in the official 4PDA thread linked in the header and footer.',
-      q6: 'How does Twitch 1080p RU proxy work?',
-      a6: 'When enabled in Settings, only the text M3U8 master playlist is fetched via ReYohoho — video traffic and account tokens are never proxied. If the proxy times out in 3–5s, playback falls back to direct Twitch automatically.',
+      a5: 'Open an issue on GitHub (ready-made templates available) or post in the official 4PDA thread linked in the header and footer.',
+      q6: 'How does "Twitch 1080p for Russia" work?',
+      a6: 'When turned on in Settings, only the list of available stream qualities is requested through a helper server — video plays directly and your account details are never shared. If the server does not reply within a few seconds, the player falls back automatically.',
       footerNote: 'Unofficial Boosty & Twitch client for Android TV'
     }
   };
@@ -243,7 +251,58 @@
     var toggle = document.getElementById('langToggle');
     if (toggle) toggle.textContent = currentLang === 'ru' ? 'EN' : 'RU';
     updateLightboxCaption();
+    updateModeHint();
+    if (activeReleaseState) renderReleaseState(activeReleaseState);
   }
+
+  // --- Interactive Mode Pills in Feature Card 1 ---
+  var activeMode = 'twisty';
+  var modeButtons = Array.prototype.slice.call(document.querySelectorAll('[data-mode]'));
+
+  function updateModeHint() {
+    var hintEl = document.getElementById('modeHint');
+    if (!hintEl) return;
+    var map = {
+      boosty: 'modeBoostyHint',
+      twitch: 'modeTwitchHint',
+      twisty: 'modeTwistyHint'
+    };
+    var key = map[activeMode] || 'modeTwistyHint';
+    hintEl.setAttribute('data-i18n', key);
+    if (I18N[currentLang] && I18N[currentLang][key]) {
+      hintEl.textContent = I18N[currentLang][key];
+    }
+  }
+
+  function selectMode(mode) {
+    activeMode = mode;
+    modeButtons.forEach(function (b) {
+      var act = b.getAttribute('data-mode') === mode;
+      b.classList.toggle('mini-pill-active', act);
+      b.setAttribute('aria-pressed', act ? 'true' : 'false');
+    });
+    updateModeHint();
+  }
+
+  modeButtons.forEach(function (b, i) {
+    b.addEventListener('click', function () {
+      selectMode(b.getAttribute('data-mode'));
+    });
+    b.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        var next = modeButtons[(i + 1) % modeButtons.length];
+        selectMode(next.getAttribute('data-mode'));
+        next.focus();
+      }
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        var prev = modeButtons[(i - 1 + modeButtons.length) % modeButtons.length];
+        selectMode(prev.getAttribute('data-mode'));
+        prev.focus();
+      }
+    });
+  });
 
   var langToggle = document.getElementById('langToggle');
   if (langToggle) {
@@ -251,7 +310,6 @@
       applyLang(currentLang === 'ru' ? 'en' : 'ru');
     });
   }
-  applyLang(currentLang);
 
   // --- Screenshot Stage & Lightbox ---
   var stageTabs = Array.prototype.slice.call(document.querySelectorAll('.stage-tab'));
@@ -279,7 +337,7 @@
 
   function updateLightboxCaption() {
     var cap = document.getElementById('lightboxCaption');
-    if (cap && stageTabs[activeScreenIdx]) {
+    if (cap && stageTabs && stageTabs[activeScreenIdx]) {
       cap.textContent = stageTabs[activeScreenIdx].textContent.trim();
     }
   }
@@ -364,12 +422,12 @@
     });
   });
 
-  // --- Copy ADB Command ---
-  var copyAdbBtn = document.getElementById('copyAdbBtn');
-  var adbCode = document.getElementById('adbCode');
-  if (copyAdbBtn && adbCode) {
-    copyAdbBtn.addEventListener('click', function () {
-      var text = adbCode.textContent;
+  // --- Copy Buttons (ADB Command & Downloader URL) ---
+  function bindCopyButton(btn, getText) {
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var text = getText();
+      if (!text) return;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(showCopied, fallbackCopy);
       } else {
@@ -384,13 +442,21 @@
         document.body.removeChild(ta);
       }
       function showCopied() {
-        copyAdbBtn.textContent = I18N[currentLang].copiedBtn;
+        btn.textContent = I18N[currentLang].copiedBtn;
         setTimeout(function () {
-          copyAdbBtn.textContent = I18N[currentLang].copyBtn;
+          btn.textContent = I18N[currentLang].copyBtn;
         }, 1800);
       }
     });
   }
+
+  var copyAdbBtn = document.getElementById('copyAdbBtn');
+  var adbCode = document.getElementById('adbCode');
+  bindCopyButton(copyAdbBtn, function () { return adbCode ? adbCode.textContent : ''; });
+
+  var copyUrlBtn = document.getElementById('copyUrlBtn');
+  var downloaderUrl = document.getElementById('downloaderUrl');
+  bindCopyButton(copyUrlBtn, function () { return downloaderUrl ? 'https://' + downloaderUrl.textContent.trim() : ''; });
 
   // --- Mobile Sticky Dock Visibility ---
   var mobileDock = document.getElementById('mobileDock');
@@ -588,5 +654,6 @@
       .catch(function () {});
   }
 
+  applyLang(currentLang);
   hydrateReleases();
 })();

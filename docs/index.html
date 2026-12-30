@@ -99,10 +99,10 @@
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="release-pill" id="releasePill">
+          <a class="release-pill" id="releasePill" href="#changelog">
             <span class="live-dot" aria-hidden="true"></span>
             <span id="heroVersionText"><!-- AUTO-SYNC:HERO-PILL:START -->v1.3.1 · 3.66 МБ · Android TV 6.0+<!-- AUTO-SYNC:HERO-PILL:END --></span>
-          </div>
+          </a>
 
           <h1 class="hero-title" data-i18n="heroTitle">
             Boosty и Twitch<br />на большом экране
@@ -188,29 +188,31 @@
             <div class="card-badges">
               <span class="tag tag-boosty">Boosty</span>
               <span class="tag tag-twitch">Twitch</span>
-              <span class="tag tag-live">● LIVE 30s</span>
+              <span class="tag tag-live">● LIVE</span>
             </div>
             <h3 data-i18n="f1Title">Boosty и Twitch — вместе или по отдельности</h3>
             <p data-i18n="f1Text">
               Оставьте в настройках оба сервиса сразу, только Boosty или только Twitch. Приложение запоминает место просмотра прямо в аккаунте Boosty, обновляет обложки активных стримов каждые 5 минут и показывает в углу экрана уведомление, когда автор выходит в эфир.
             </p>
-            <div class="mini-modes" aria-hidden="true">
-              <span class="mini-pill">⚡ Boosty</span>
-              <span class="mini-pill">📺 Twitch</span>
-              <span class="mini-pill mini-pill-active">✦ Twisty</span>
+            <div class="mini-modes" role="group" aria-label="Режим работы">
+              <button type="button" class="mini-pill" data-mode="boosty" aria-pressed="false">⚡ Boosty</button>
+              <button type="button" class="mini-pill" data-mode="twitch" aria-pressed="false">📺 Twitch</button>
+              <button type="button" class="mini-pill mini-pill-active" data-mode="twisty" aria-pressed="true">✦ Twisty</button>
             </div>
+            <p class="mode-hint" id="modeHint" data-i18n="modeTwistyHint">Объединённый режим: подписки и записи Boosty + прямые эфиры Twitch на одном экране.</p>
           </article>
 
           <!-- Card 2: Player + Chat + External -->
           <article class="card">
             <div class="card-badges">
+              <span class="tag">4K / Full HD</span>
               <span class="tag">1080p РФ</span>
               <span class="tag">7TV · BTTV · FFZ</span>
               <span class="tag">Таймер сна</span>
             </div>
             <h3 data-i18n="f2Title">Удобный плеер, живые чаты и внешние плееры</h3>
             <p data-i18n="f2Text">
-              Twitch в 1080p в России, меньше рекламы на стримах, живые чаты для Twitch (с историей сообщений, смайлами 7TV/BTTV/FFZ и размером шрифта S/M/L) и Boosty. Автоподстройка частоты экрана для плавной картинки, таймер сна 15–90 мин и поддержка Vimu, MX Player, VLC.
+              Умный подбор качества под ваш телевизор или 4K/Full HD проектор, Twitch в 1080p в России и меньше рекламы. Живые чаты для Twitch (история сообщений, смайлы 7TV/BTTV/FFZ, шрифт S/M/L) и Boosty, плавная авточастота экрана, таймер сна 15–90 мин и стабильный запуск в Vimu, MX Player, VLC, Nova.
             </p>
           </article>
 
@@ -238,16 +240,16 @@
             <p data-i18n="f4Text">
               Попробуйте переключить тему прямо здесь: Фирменная Twisty, строгая Тёмная для OLED и проекторов или Светлая. Три масштаба интерфейса, стабильная работа даже на старых приставках с Android 6.0+, защита от случайного выхода и обновление прямо с телевизора.
             </p>
-            <div class="inline-theme-cards">
-              <button type="button" class="theme-chip" data-set-theme="twisty">
+            <div class="inline-theme-cards" role="group" aria-label="Выбор темы">
+              <button type="button" class="theme-chip" data-set-theme="twisty" aria-pressed="true">
                 <span class="swatch swatch-twisty"></span>
                 <span data-i18n="themeTwistyFull">Фирменный Twisty</span>
               </button>
-              <button type="button" class="theme-chip" data-set-theme="dark">
+              <button type="button" class="theme-chip" data-set-theme="dark" aria-pressed="false">
                 <span class="swatch swatch-dark"></span>
                 <span data-i18n="themeDarkFull">Тёмная (OLED / проектор)</span>
               </button>
-              <button type="button" class="theme-chip" data-set-theme="light">
+              <button type="button" class="theme-chip" data-set-theme="light" aria-pressed="false">
                 <span class="swatch swatch-light"></span>
                 <span data-i18n="themeLightFull">Светлая</span>
               </button>
@@ -287,7 +289,8 @@
               </a>
               <div class="url-box">
                 <span class="url-label" data-i18n="urlForDownloader">Прямая ссылка для Downloader:</span>
-                <code>haradreamer.github.io/twisty-releases/download.html</code>
+                <a class="url-code-link" href="https://haradreamer.github.io/twisty-releases/download.html" rel="noopener"><code id="downloaderUrl">haradreamer.github.io/twisty-releases/download.html</code></a>
+                <button type="button" class="btn-glass copy-mini-btn" id="copyUrlBtn" data-i18n="copyBtn">Скопировать</button>
               </div>
             </div>
           </div>
@@ -295,7 +298,7 @@
           <!-- Panel: Phone -> TV -->
           <div class="install-panel" data-install-panel="phone">
             <ol class="steps-list">
-              <li data-i18n="phoneStep1">Скачайте единый универсальный APK (3.6 МБ) прямо на смартфон кнопкой ниже.</li>
+              <li data-i18n="phoneStep1">Скачайте единый APK (~3.7 МБ) прямо на смартфон кнопкой ниже.</li>
               <li data-i18n="phoneStep2">Передайте файл на приставку или проектор через Send Files to TV, LocalSend или флешку.</li>
               <li data-i18n="phoneStep3">Откройте APK в файловом менеджере на ТВ и подтвердите установку.</li>
             </ol>
@@ -322,7 +325,7 @@ adb install -r twisty-v1.3.1.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
                 <span data-i18n="ctaDownloadPc">Скачать APK для ADB</span>
                 <span class="btn-meta js-apk-meta">v1.3.1</span>
               </a>
-              <span class="sha-chip" id="shaDisplay">SHA-256 проверяется при обновлении</span>
+              <span class="sha-chip" id="shaDisplay" data-i18n="verifyNote">Подлинность файла проверяется автоматически</span>
             </div>
           </div>
 

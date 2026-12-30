@@ -1,17 +1,33 @@
 {
-  "tag": "v1.4.1",
-  "version": "1.4.1",
-  "name": "Twisty v1.4.1",
-  "published_at": "2026-12-30T10:44:58Z",
+  "tag": "v1.4.2",
+  "version": "1.4.2",
+  "name": "Twisty v1.4.2",
+  "published_at": "2026-12-30T10:58:01Z",
   "date_ru": "30.12.2026",
-  "apk_name": "twisty-v1.4.1.apk",
-  "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.1/twisty-v1.4.1.apk",
+  "apk_name": "twisty-v1.4.2.apk",
+  "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.2/twisty-v1.4.2.apk",
   "latest_url": "https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk",
-  "size_bytes": 3827009,
+  "size_bytes": 3827024,
   "size_mb": "3.65",
-  "sha256": "e5404ef1e6fa349533bbfe25272ff2647c358e29e5d507b230378b3bd117a4b3",
-  "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.4.1",
+  "sha256": "5146368fde7b2678e26def10ce520b2600377e660a9a870b292a0b495695cf5b",
+  "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.4.2",
   "releases": [
+    {
+      "tag": "v1.4.2",
+      "name": "Twisty v1.4.2",
+      "published_at": "2026-12-30T10:58:01Z",
+      "date_ru": "30.12.2026",
+      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.4.2",
+      "apk_name": "twisty-v1.4.2.apk",
+      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.2/twisty-v1.4.2.apk",
+      "size_bytes": 3827024,
+      "bullets": [
+        "Симметричное меню настроек (по 2 плашки в строке): переработана группировка разделов:",
+        "Воспроизведение: строка 1 — Плеер | Качество, строка 2 — 1080p+ РФ | AFR.",
+        "Внешний вид: строка 1 — Масштаб чата | Масштаб интерфейса, строка 2 — Язык | Тема.",
+        "Выпадающие списки масштаба интерфейса и темы теперь открываются строго под своими строками с выровненной стрелкой-кареткой, а все плашки имеют единую ширину и стиль."
+      ]
+    },
     {
       "tag": "v1.4.1",
       "name": "Twisty v1.4.1",
@@ -41,21 +57,6 @@
         "Флагманское обновление дизайна и карточек: обновлённая сетка с аватарами авторов, чистое оформление превью без нагромождения меток, внешняя градиентная подсветка фокуса, обновлённая страница канала с быстрыми #тегами и голосом, а также единая иконка и ТВ-баннер в меню Android TV.",
         "Новый пакет экранов входа и кино-плеер: стеклянный экран QR-входа Twitch с живым таймером и плитками кода, международный ввод телефона для Boosty SMS, обновлённый ТВ-курсор с ореолом в браузере, стеклянное окно выбора качества, индикатор перемотки (+0:30 · 14:20), бейджи ролей в чате и защита от белой засветки панелей в светлой теме.",
         "Полный перевод интерфейса RU / EN и внутренняя стабильность: мгновенное переключение русского и английского языка на всех экранах без перезапуска, поддержка более 60 авторов Boosty и до 300 онлайн-каналов Twitch, улучшенная совместимость с Android 6+ и проверка целостности APK перед установкой."
-      ]
-    },
-    {
-      "tag": "v1.3.1",
-      "name": "Twisty v1.3.1",
-      "published_at": "2026-12-29T17:23:20Z",
-      "date_ru": "29.12.2026",
-      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.3.1",
-      "apk_name": "twisty-v1.3.1.apk",
-      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.3.1/twisty-v1.3.1.apk",
-      "size_bytes": 3836145,
-      "bullets": [
-        "Умный подбор качества под ваш телевизор и проектор: приложение теперь точно определяет реальное разрешение экрана — на 4K-экранах и проекторах открываются 1440p и 4K, а на Full HD-устройствах лишние недоступные разрешения больше не показываются.",
-        "Чёткая работа режима «Авто» на 4K-проекторах: встроенный плеер автоматически выбирает 1440p и 4K, если они доступны у ролика.",
-        "Стабильный запуск во внешних плеерах (Vimu, VLC, MX, Nova): исправлена ошибка воспроизведения записей Boosty и улучшен выбор максимального качества для прямых эфиров в режиме «Авто»."
       ]
     }
   ]

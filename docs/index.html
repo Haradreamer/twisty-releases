@@ -101,7 +101,7 @@
         <div class="hero-copy">
           <a class="release-pill" id="releasePill" href="#changelog">
             <span class="live-dot" aria-hidden="true"></span>
-            <span id="heroVersionText"><!-- AUTO-SYNC:HERO-PILL:START -->v1.4.1 · 3.65 МБ · Android TV 6.0+<!-- AUTO-SYNC:HERO-PILL:END --></span>
+            <span id="heroVersionText"><!-- AUTO-SYNC:HERO-PILL:START -->v1.4.2 · 3.65 МБ · Android TV 6.0+<!-- AUTO-SYNC:HERO-PILL:END --></span>
           </a>
 
           <h1 class="hero-title" data-i18n="heroTitle">
@@ -120,7 +120,7 @@
               </svg>
               <span>
                 <span data-i18n="ctaDownload">Скачать APK</span>
-                <span class="btn-meta js-apk-meta">v1.4.1</span>
+                <span class="btn-meta js-apk-meta">v1.4.2</span>
               </span>
             </a>
 
@@ -285,7 +285,7 @@
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadDirect">Скачать актуальный APK</span>
-                <span class="btn-meta js-apk-meta">v1.4.1</span>
+                <span class="btn-meta js-apk-meta">v1.4.2</span>
               </a>
               <div class="url-box">
                 <span class="url-label" data-i18n="urlForDownloader">Прямая ссылка для Downloader:</span>
@@ -305,7 +305,7 @@
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadPhone">Скачать APK на телефон</span>
-                <span class="btn-meta js-apk-meta">v1.4.1</span>
+                <span class="btn-meta js-apk-meta">v1.4.2</span>
               </a>
             </div>
           </div>
@@ -317,13 +317,13 @@
             </p>
             <div class="code-card">
               <pre><code id="adbCode"><!-- AUTO-SYNC:ADB:START -->adb connect 192.168.1.XXX:5555
-adb install -r twisty-v1.4.1.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
+adb install -r twisty-v1.4.2.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               <button type="button" class="btn-glass copy-btn" id="copyAdbBtn" data-i18n="copyBtn">Скопировать</button>
             </div>
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadPc">Скачать APK для ADB</span>
-                <span class="btn-meta js-apk-meta">v1.4.1</span>
+                <span class="btn-meta js-apk-meta">v1.4.2</span>
               </a>
               <span class="sha-chip" id="shaDisplay" data-i18n="verifyNote">Подлинность файла проверяется автоматически</span>
             </div>
@@ -425,6 +425,20 @@ adb install -r twisty-v1.4.1.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
         <div class="releases-grid" id="releasesGrid"><!-- AUTO-SYNC:RELEASES:START -->
           <article class="card release-card">
             <div class="release-top">
+              <span class="release-tag">v1.4.2</span>
+              <span class="release-date">30.12.2026</span>
+            </div>
+            <ul>
+              <li>Симметричное меню настроек (по 2 плашки в строке): переработана группировка разделов:</li>
+              <li>Воспроизведение: строка 1 — Плеер | Качество, строка 2 — 1080p+ РФ | AFR.</li>
+              <li>Внешний вид: строка 1 — Масштаб чата | Масштаб интерфейса, строка 2 — Язык | Тема.</li>
+              <li>Выпадающие списки масштаба интерфейса и темы теперь открываются строго под своими строками с выровненной стрелкой-кареткой, а все плашки имеют единую ширину и стиль.</li>
+            </ul>
+            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.2/twisty-v1.4.2.apk" target="_blank" rel="noopener">twisty-v1.4.2.apk →</a>
+          </article>
+
+          <article class="card release-card">
+            <div class="release-top">
               <span class="release-tag">v1.4.1</span>
               <span class="release-date">30.12.2026</span>
             </div>
@@ -448,19 +462,6 @@ adb install -r twisty-v1.4.1.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               <li>Полный перевод интерфейса RU / EN и внутренняя стабильность: мгновенное переключение русского и английского языка на всех экранах без перезапуска, поддержка более 60 авторов Boosty и до 300 онлайн-каналов Twitch, улучшенная совместимость с Android 6+ и проверка целостности APK перед установкой.</li>
             </ul>
             <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.0/twisty-v1.4.0.apk" target="_blank" rel="noopener">twisty-v1.4.0.apk →</a>
-          </article>
-
-          <article class="card release-card">
-            <div class="release-top">
-              <span class="release-tag">v1.3.1</span>
-              <span class="release-date">29.12.2026</span>
-            </div>
-            <ul>
-              <li>Умный подбор качества под ваш телевизор и проектор: приложение теперь точно определяет реальное разрешение экрана — на 4K-экранах и проекторах открываются 1440p и 4K, а на Full HD-устройствах лишние недоступные разрешения больше не показываются.</li>
-              <li>Чёткая работа режима «Авто» на 4K-проекторах: встроенный плеер автоматически выбирает 1440p и 4K, если они доступны у ролика.</li>
-              <li>Стабильный запуск во внешних плеерах (Vimu, VLC, MX, Nova): исправлена ошибка воспроизведения записей Boosty и улучшен выбор максимального качества для прямых эфиров в режиме «Авто».</li>
-            </ul>
-            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.3.1/twisty-v1.3.1.apk" target="_blank" rel="noopener">twisty-v1.3.1.apk →</a>
           </article>
         <!-- AUTO-SYNC:RELEASES:END --></div>
       </div>
@@ -528,7 +529,7 @@ adb install -r twisty-v1.4.1.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
   <div class="mobile-dock" id="mobileDock" aria-hidden="true">
     <a class="btn-primary mobile-dock-dl js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
       <span data-i18n="ctaDownload">Скачать APK</span>
-      <span class="btn-meta js-apk-meta">v1.4.1</span>
+      <span class="btn-meta js-apk-meta">v1.4.2</span>
     </a>
     <a class="btn-glass mobile-dock-4pda" href="https://4pda.to/forum/index.php?showtopic=1132767" target="_blank" rel="noopener">4PDA</a>
   </div>

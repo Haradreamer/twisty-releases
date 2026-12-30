@@ -44,11 +44,11 @@ Subscriptions, live streams, live chat with emotes, favorites, and fast search �
 ## ✨ Features
 
 - **Boosty & Twitch together or separately** — choose both services, Boosty only, or Twitch only in Settings.
-- **Sync & Live alerts** — Boosty watch progress syncs with your account across devices; live streams stay at the top with auto-refreshing thumbnails and compact corner alerts when a creator goes live.
+- **Sync, Live alerts & Scheduled timers** — Boosty watch progress syncs with your account across devices; live streams stay at the top with auto-refreshing thumbnails, upcoming streams appear as countdown capsules in the top bar, and a subtle corner alert pops up when a creator goes live.
 - **Live chat on Twitch & Boosty** — Off, Overlay, or Side panel with adjustable font size (`S / M / L`). Twitch chat loads recent messages and supports 7TV, BTTV, and FFZ emotes.
-- **Smooth TV player** — quality selector (with live active-resolution dot), speed, audio tracks, subtitles, **Auto Frame Rate**, **Sleep Timer** (15–90 min), Twitch ad filtering, 1080p RU mode, and external players (**Vimu**, **MX Player**, **VLC**).
+- **Smooth TV player** — smart 4K / Full HD quality matching for TVs and projectors, Twitch up to 1440p/4K in "1080p+ RU" mode, ad filtering, Auto Frame Rate, Sleep Timer (15–90 min), smart keep-screen-on during playback, and external players (**Vimu**, **MX Player**, **VLC**, **Nova**).
 - **Fast search, Voice & Favorites (`★`)** — instant search across all subscriptions + voice input; hold **OK** on any video to open the creator, save to Favorites, or find similar videos.
-- **3 themes & Auto-updates** — Twisty, Dark (great for OLED/projectors), and Light themes, `S / M / L` UI scale, `RU / EN` languages, and one-click updates right on your TV.
+- **3 themes & Full RU/EN UI** — Twisty, Dark (great for OLED/projectors), and Light themes, symmetrical Settings drawer, instant RU/EN switch on every screen, and one-click updates right on your TV.
 
 ## 📥 Installation
 

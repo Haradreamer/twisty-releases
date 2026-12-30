@@ -12,7 +12,7 @@ body:
     attributes:
       label: Версия Twisty
       description: Посмотреть можно в Настройках → Система → Обновление (или имя установленного APK)
-      placeholder: "например, v1.3.1"
+      placeholder: "например, v1.4.4"
     validations:
       required: true
   - type: input

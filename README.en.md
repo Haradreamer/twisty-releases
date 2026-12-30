@@ -19,7 +19,9 @@ Subscriptions, live streams, live chat with emotes, favorites, and fast search �
 </p>
 
 <p>
-  <a href="https://haradreamer.github.io/twisty-releases/"><strong>🌐 Project Website</strong></a>
+  <a href="https://twisty-tv.vercel.app/"><strong>🌐 Project Website</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://haradreamer.github.io/twisty-releases/">Mirror (GitHub Pages)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk"><strong>📥 Download APK</strong></a>
   &nbsp;·&nbsp;
@@ -54,12 +56,12 @@ Subscriptions, live streams, live chat with emotes, favorites, and fast search �
 
 Works on any **Android TV / Google TV / Android 6.0+** box or projector (~3.7 MB APK).
 
-1. Download **`twisty-latest.apk`** directly [here](https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk) or open `haradreamer.github.io/twisty-releases/download.html` in TV **Downloader**.
+1. Download **`twisty-latest.apk`** directly [here](https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk) or open `twisty-tv.vercel.app/download.html` in TV **Downloader**.
 2. Install the APK and sign in to **Boosty** (on-screen cursor login or phone SMS) and/or **Twitch** (quick QR code or password).
 
 ## 💬 Feedback
 
-- 🌐 [Project Website](https://haradreamer.github.io/twisty-releases/)
+- 🌐 [Project Website (Vercel)](https://twisty-tv.vercel.app/) · [Mirror (GitHub Pages)](https://haradreamer.github.io/twisty-releases/)
 - 💬 [4PDA Thread](https://4pda.to/forum/index.php?showtopic=1132767)
 - 🐛 [Report a bug](https://github.com/Haradreamer/twisty-releases/issues/new?template=bug_report.yml)
 - 💡 [Request a feature](https://github.com/Haradreamer/twisty-releases/issues/new?template=feature_request.yml)

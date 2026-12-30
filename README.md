@@ -19,7 +19,9 @@
 </p>
 
 <p>
-  <a href="https://haradreamer.github.io/twisty-releases/"><strong>🌐 Сайт проекта</strong></a>
+  <a href="https://twisty-tv.vercel.app/"><strong>🌐 Сайт проекта</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://haradreamer.github.io/twisty-releases/">Зеркало (GitHub Pages)</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk"><strong>📥 Скачать APK</strong></a>
   &nbsp;·&nbsp;
@@ -70,7 +72,7 @@
 
 Подойдёт любой телевизор, приставка или проектор на **Android TV / Google TV / Android 6.0+** (один файл размером около 3.7 МБ).
 
-1. **Прямо на ТВ или проекторе:** откройте [сайт Twisty](https://haradreamer.github.io/twisty-releases/) или введите в приложении **Downloader** адрес `haradreamer.github.io/twisty-releases/download.html` (или прямую ссылку [`twisty-latest.apk`](https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk)).
+1. **Прямо на ТВ или проекторе:** откройте [сайт Twisty](https://twisty-tv.vercel.app/) или введите в приложении **Downloader** короткий адрес `twisty-tv.vercel.app/download.html` (либо прямую ссылку [`twisty-latest.apk`](https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk)).
 2. **С телефона:** скачайте APK на смартфон и перекиньте на приставку через **Send Files to TV**, **LocalSend** или на флешке.
 3. Откройте файл на телевизоре и подтвердите установку (при первом запуске система может попросить разрешить установку из этого источника).
 
@@ -141,7 +143,7 @@ If you find **Twisty** useful, give it a ⭐ on [GitHub](https://github.com/Hara
 
 ## 💬 Связь и обсуждение
 
-- 🌐 [Сайт Twisty](https://haradreamer.github.io/twisty-releases/)
+- 🌐 [Сайт Twisty (Vercel)](https://twisty-tv.vercel.app/) · [Зеркало (GitHub Pages)](https://haradreamer.github.io/twisty-releases/)
 - 💬 [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1132767)
 - 🐛 [Сообщить о проблеме](https://github.com/Haradreamer/twisty-releases/issues/new?template=bug_report.yml)
 - 💡 [Предложить идею](https://github.com/Haradreamer/twisty-releases/issues/new?template=feature_request.yml)

@@ -1,17 +1,31 @@
 {
-  "tag": "v1.4.4",
-  "version": "1.4.4",
-  "name": "Twisty v1.4.4",
-  "published_at": "2026-12-30T11:55:40Z",
+  "tag": "v1.4.5",
+  "version": "1.4.5",
+  "name": "Twisty v1.4.5",
+  "published_at": "2026-12-30T12:59:58Z",
   "date_ru": "30.12.2026",
-  "apk_name": "twisty-v1.4.4.apk",
-  "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.4/twisty-v1.4.4.apk",
+  "apk_name": "twisty-v1.4.5.apk",
+  "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.5/twisty-v1.4.5.apk",
   "latest_url": "https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk",
-  "size_bytes": 3827023,
+  "size_bytes": 3827025,
   "size_mb": "3.65",
-  "sha256": "b23f4b249de510f7825615037be482739402edf974783cd21d35dba621fe2dc5",
-  "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.4.4",
+  "sha256": "d467305752dd16adb0cc3b4758df943b7ef93e3bf80b7f73d2b9cfc2650154cc",
+  "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.4.5",
   "releases": [
+    {
+      "tag": "v1.4.5",
+      "name": "Twisty v1.4.5",
+      "published_at": "2026-12-30T12:59:58Z",
+      "date_ru": "30.12.2026",
+      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.4.5",
+      "apk_name": "twisty-v1.4.5.apk",
+      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.5/twisty-v1.4.5.apk",
+      "size_bytes": 3827025,
+      "bullets": [
+        "Корректный запуск системной заставки (скринсейвера) на главной: через 60 секунд бездействия в меню приложения автоматически ставятся на паузу 60 FPS пульсация бейджа LIVE, тикер часов, таймеры анонсов, обновление живых превью и фоновый опрос стримов — экран становится полностью статичным (0 FPS) со снятыми флагами FLAG_KEEP_SCREEN_ON, позволяя заставке и энергосбережению приставки срабатывать штатно. При нажатии любой кнопки пульта всё мгновенно оживает; в плеере защита от сна и мониторинг стримов работают без изменений.",
+        "Мелкая полировка: доведена локализация ошибки выхода и улучшен контраст подсказок контекстного меню во всех темах."
+      ]
+    },
     {
       "tag": "v1.4.4",
       "name": "Twisty v1.4.4",
@@ -41,19 +55,6 @@
         "Возвращён пункт «Авто» в выборе качества в настройках.",
         "Понятные подписи масштаба: вместо S / M / L в настройках интерфейса и чата теперь «Маленький», «Средний» и «Крупный».",
         "Удобный фокус пульта в настройках: после смены темы, масштаба, языка или качества курсор остаётся на той же кнопке, чтобы можно было сразу выбрать другой вариант."
-      ]
-    },
-    {
-      "tag": "v1.4.2",
-      "name": "Twisty v1.4.2",
-      "published_at": "2026-12-30T10:58:01Z",
-      "date_ru": "30.12.2026",
-      "html_url": "https://github.com/Haradreamer/twisty-releases/releases/tag/v1.4.2",
-      "apk_name": "twisty-v1.4.2.apk",
-      "apk_url": "https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.2/twisty-v1.4.2.apk",
-      "size_bytes": 3827024,
-      "bullets": [
-        "Аккуратное симметричное меню настроек: пункты в «Воспроизведении» и «Внешнем виде» выстроены ровно по две кнопки в ряд, а выпадающие списки открываются прямо под выбранной строкой."
       ]
     }
   ]

@@ -130,7 +130,11 @@ Twisty использует встроенный голосовой ввод в�
 <details>
 <summary><strong>Как поддержать проект?</strong></summary>
 
-Поддержка полностью добровольная — в приложении есть пункт **Настройки → Система → Нравится Twisty?**. А здесь всегда помогают звёздочка ⭐ и ваши отзывы!
+Поддержка полностью добровольная — в приложении есть пункт **Настройки → Система → Нравится Twisty?**. Ваши отзывы тоже очень важны.
+
+Если **Twisty** вам полезен, поставьте ⭐ на [GitHub](https://github.com/Haradreamer/twisty-releases). Это помогает развитию проекта.
+
+If you find **Twisty** useful, give it a ⭐ on [GitHub](https://github.com/Haradreamer/twisty-releases). It helps the project grow.
 </details>
 
 ---

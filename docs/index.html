@@ -101,7 +101,7 @@
         <div class="hero-copy">
           <a class="release-pill" id="releasePill" href="#changelog">
             <span class="live-dot" aria-hidden="true"></span>
-            <span id="heroVersionText"><!-- AUTO-SYNC:HERO-PILL:START -->v1.4.3 · 3.65 МБ · Android TV 6.0+<!-- AUTO-SYNC:HERO-PILL:END --></span>
+            <span id="heroVersionText"><!-- AUTO-SYNC:HERO-PILL:START -->v1.4.4 · 3.65 МБ · Android TV 6.0+<!-- AUTO-SYNC:HERO-PILL:END --></span>
           </a>
 
           <h1 class="hero-title" data-i18n="heroTitle">
@@ -120,7 +120,7 @@
               </svg>
               <span>
                 <span data-i18n="ctaDownload">Скачать APK</span>
-                <span class="btn-meta js-apk-meta">v1.4.3</span>
+                <span class="btn-meta js-apk-meta">v1.4.4</span>
               </span>
             </a>
 
@@ -285,7 +285,7 @@
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadDirect">Скачать актуальный APK</span>
-                <span class="btn-meta js-apk-meta">v1.4.3</span>
+                <span class="btn-meta js-apk-meta">v1.4.4</span>
               </a>
               <div class="url-box">
                 <span class="url-label" data-i18n="urlForDownloader">Прямая ссылка для Downloader:</span>
@@ -305,7 +305,7 @@
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadPhone">Скачать APK на телефон</span>
-                <span class="btn-meta js-apk-meta">v1.4.3</span>
+                <span class="btn-meta js-apk-meta">v1.4.4</span>
               </a>
             </div>
           </div>
@@ -317,13 +317,13 @@
             </p>
             <div class="code-card">
               <pre><code id="adbCode"><!-- AUTO-SYNC:ADB:START -->adb connect 192.168.1.XXX:5555
-adb install -r twisty-v1.4.3.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
+adb install -r twisty-v1.4.4.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               <button type="button" class="btn-glass copy-btn" id="copyAdbBtn" data-i18n="copyBtn">Скопировать</button>
             </div>
             <div class="install-footer">
               <a class="btn-primary js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
                 <span data-i18n="ctaDownloadPc">Скачать APK для ADB</span>
-                <span class="btn-meta js-apk-meta">v1.4.3</span>
+                <span class="btn-meta js-apk-meta">v1.4.4</span>
               </a>
               <span class="sha-chip" id="shaDisplay" data-i18n="verifyNote">Подлинность файла проверяется автоматически</span>
             </div>
@@ -425,6 +425,20 @@ adb install -r twisty-v1.4.3.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
         <div class="releases-grid" id="releasesGrid"><!-- AUTO-SYNC:RELEASES:START -->
           <article class="card release-card">
             <div class="release-top">
+              <span class="release-tag">v1.4.4</span>
+              <span class="release-date">30.12.2026</span>
+            </div>
+            <ul>
+              <li>Единый стиль всех переключателей в настройках: все 8 параметров разделов «Воспроизведение» (Плеер, Качество, 1080p+ РФ, AFR) и «Внешний вид» (Масштаб чата, Масштаб интерфейса, Язык, Тема) открываются одинаковым вертикальным выпадающим списком с пояснениями, галочкой и стабильным удержанием фокуса.</li>
+              <li>Чёткое выделение и работа капсул таймера анонсов: убрана обрезка рамки фокуса в верхней панели, исправлен контраст в Тёмной теме и на масштабе 114% (с бейджем +N), исправлен текст при &lt; 60 сек, а нажатие OK по анонсу Twitch показывает фирменную стеклянную плашку с названием стрима и точным отсчётом.</li>
+              <li>Стабильность AFR, стримов, чата и плеера: AFR больше не сбрасывает частоту экрана на 60 Гц при смене битрейта, исправлена синхронизация защиты от сна после сворачивания, ускорено переподключение чата Twitch и убраны гонки в LiveStreamMonitor, Boosty-чате и ручной проверке обновлений; завершённые видео больше не вытесняют недосмотренные из «Продолжить просмотр».</li>
+              <li>Полировка интерфейса и совместимости: уведомление о стриме поверх плеера привязано к кино-тёмной теме (не слепит белым в светлой теме), исправлена обрезка кнопки «← Все видео» в Избранном, улучшен фокус в поиске и окне веб-входа, а парсер расписания Twitch полностью совместим с Android 6 (API 23).</li>
+            </ul>
+            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.4/twisty-v1.4.4.apk" target="_blank" rel="noopener">twisty-v1.4.4.apk →</a>
+          </article>
+
+          <article class="card release-card">
+            <div class="release-top">
               <span class="release-tag">v1.4.3</span>
               <span class="release-date">30.12.2026</span>
             </div>
@@ -448,19 +462,6 @@ adb install -r twisty-v1.4.3.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               <li>Выпадающие списки масштаба интерфейса и темы теперь открываются строго под своими строками с выровненной стрелкой-кареткой, а все плашки имеют единую ширину и стиль.</li>
             </ul>
             <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.2/twisty-v1.4.2.apk" target="_blank" rel="noopener">twisty-v1.4.2.apk →</a>
-          </article>
-
-          <article class="card release-card">
-            <div class="release-top">
-              <span class="release-tag">v1.4.1</span>
-              <span class="release-date">30.12.2026</span>
-            </div>
-            <ul>
-              <li>Капсулы таймеров и уведомления об анонсах стримов (Boosty и Twitch): когда автор планирует отложенную трансляцию, в правом верхнем углу на 7 секунд появляется уведомление с обратным отсчётом (на главном экране и поверх запущенного видео), а активные таймеры висят компактными капсулами в верхней строке слева от «Поиск» (несколько анонсов отображаются рядом) и в шапке канала Boosty.</li>
-              <li>Умная защита от сна и заставки: экран удерживается включённым только во время реального воспроизведения или буферизации видео/стрима; в интерфейсе (главная, поиск, настройки, канал), на паузе, при ошибке и после окончания ролика работают стандартные правила заставки и энергосбережения устройства.</li>
-              <li>Стабильный фокус в настройках: переключение режима работы (Boosty / Twitch / Twisty) больше не сбрасывает фокус на главный экран — курсор пульта остаётся на выбранной кнопке.</li>
-            </ul>
-            <a class="release-dl" href="https://github.com/Haradreamer/twisty-releases/releases/download/v1.4.1/twisty-v1.4.1.apk" target="_blank" rel="noopener">twisty-v1.4.1.apk →</a>
           </article>
         <!-- AUTO-SYNC:RELEASES:END --></div>
       </div>
@@ -528,7 +529,7 @@ adb install -r twisty-v1.4.3.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
   <div class="mobile-dock" id="mobileDock" aria-hidden="true">
     <a class="btn-primary mobile-dock-dl js-apk-link" href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk" rel="noopener">
       <span data-i18n="ctaDownload">Скачать APK</span>
-      <span class="btn-meta js-apk-meta">v1.4.3</span>
+      <span class="btn-meta js-apk-meta">v1.4.4</span>
     </a>
     <a class="btn-glass mobile-dock-4pda" href="https://4pda.to/forum/index.php?showtopic=1132767" target="_blank" rel="noopener">4PDA</a>
   </div>

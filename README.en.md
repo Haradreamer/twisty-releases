@@ -43,6 +43,25 @@ Subscriptions, live streams, live chat with emotes, favorites, and fast search �
 > [!IMPORTANT]
 > **Unofficial client.** Twisty is an independent project not affiliated with Boosty or Twitch. Paid Boosty videos require an active subscription on your account.
 
+## 🖼 Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="docs/assets/screen-home.jpg"><img src="docs/assets/screen-home.jpg" alt="Twisty Home screen" /></a><br/>
+      <sub>Home: live streams, subscriptions &amp; timers</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="docs/assets/screen-settings.jpg"><img src="docs/assets/screen-settings.jpg" alt="Twisty Settings v1.4.6" /></a><br/>
+      <sub>Settings: mode, quality, AFR &amp; themes</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="docs/assets/screen-search.jpg"><img src="docs/assets/screen-search.jpg" alt="Twisty Search" /></a><br/>
+      <sub>Fast text &amp; voice search across subscriptions</sub>
+    </td>
+  </tr>
+</table>
+
 ## ✨ Features
 
 - **Boosty & Twitch together or separately** — choose both services, Boosty only, or Twitch only in Settings.

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0D0C14" id="metaThemeColor" />
   <title>Twisty — Boosty и Twitch для Android TV и проекторов</title>
-  <meta name="description" content="Удобный клиент Boosty и Twitch для телевизоров, приставок и проекторов на Android TV. Подписки, прямые эфиры, живой чат со смайлами, 1080p в РФ, таймер сна и 3 темы." />
+  <meta name="description" content="Удобный клиент Boosty и Twitch для телевизоров, приставок и проекторов на Android TV. Подписки, комментарии и реакции Boosty в плеере, Мультистрим, живой чат со смайлами, 1440p/4K в РФ и 3 темы." />
   <link rel="canonical" href="https://twisty-tv.vercel.app/" />
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/icon-200.png?v=2" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://twisty-tv.vercel.app/" />
   <meta property="og:title" content="Twisty — Boosty и Twitch для Android TV" />
-  <meta property="og:description" content="Boosty и Twitch на телевизоре и проекторе: 1080p в РФ, живые чаты со смайлами, таймер сна, быстрый поиск, 3 темы и внешние плееры." />
+  <meta property="og:description" content="Boosty и Twitch на телевизоре и проекторе: комментарии и реакции Boosty в плеере, Мультистрим, 1440p/4K в РФ, живые чаты со смайлами, 3 темы и внешние плееры." />
   <meta property="og:image" content="https://twisty-tv.vercel.app/assets/og-banner.jpg?v=2" />
   <meta property="og:image:width" content="1344" />
   <meta property="og:image:height" content="756" />
@@ -147,7 +147,7 @@
             <div class="tv-screen">
               <img
                 id="stageImage"
-                src="assets/screen-home.jpg?v=146"
+                src="assets/screen-home.jpg?v=181"
                 alt="Главный экран Twisty на Android TV"
                 width="1280"
                 height="720"
@@ -167,9 +167,9 @@
           </div>
 
           <div class="stage-tabs" role="tablist" aria-label="Экраны приложения">
-            <button type="button" class="stage-tab active" role="tab" aria-selected="true" data-screen="0" data-src="assets/screen-home.jpg?v=146" data-i18n="screenHome">Главный экран</button>
-            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-screen="1" data-src="assets/screen-settings.jpg?v=146" data-i18n="screenSettings">Настройки</button>
-            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-screen="2" data-src="assets/screen-search.jpg?v=146" data-i18n="screenSearch">Поиск и голос</button>
+            <button type="button" class="stage-tab active" role="tab" aria-selected="true" data-screen="0" data-src="assets/screen-home.jpg?v=181" data-i18n="screenHome">Главный экран</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-screen="1" data-src="assets/screen-settings.jpg?v=181" data-i18n="screenSettings">Настройки</button>
+            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-screen="2" data-src="assets/screen-search.jpg?v=181" data-i18n="screenSearch">Поиск и голос</button>
           </div>
         </div>
       </div>
@@ -193,7 +193,7 @@
             </div>
             <h3 data-i18n="f1Title">Boosty и Twitch — вместе или по отдельности</h3>
             <p data-i18n="f1Text">
-              Оставьте в настройках оба сервиса сразу, только Boosty или только Twitch. Место просмотра синхронизируется с аккаунтом Boosty, обложки стримов обновляются каждые 5 минут, запланированные эфиры висят таймерами в верхней панели, а при старте стрима появляется уведомление даже поверх видео.
+              Оставьте оба сервиса сразу, только Boosty или только Twitch, а лишние каналы можно скрыть без отписки. Просмотр синхронизируется с Boosty, есть «Продолжить / История / Очередь» в верхней панели, Мультистрим (2 эфира одновременно), обзор Twitch с записями (VOD) и клипами, а также таймеры анонсов.
             </p>
             <div class="mini-modes" role="group" aria-label="Режим работы">
               <button type="button" class="mini-pill" data-mode="boosty" aria-pressed="false">⚡ Boosty</button>
@@ -206,14 +206,14 @@
           <!-- Card 2: Player + Chat + External -->
           <article class="card">
             <div class="card-badges">
-              <span class="tag">4K / 1440p</span>
-              <span class="tag">1080p+ РФ</span>
+              <span class="tag">Комментарии Boosty</span>
+              <span class="tag">Мультистрим</span>
+              <span class="tag">1440p / 4K РФ</span>
               <span class="tag">7TV · BTTV · FFZ</span>
-              <span class="tag">Таймер сна</span>
             </div>
-            <h3 data-i18n="f2Title">Удобный плеер, живые чаты и внешние плееры</h3>
+            <h3 data-i18n="f2Title">Комментарии в плеере, живые чаты и Мультистрим</h3>
             <p data-i18n="f2Text">
-              Умный подбор качества под ваш ТВ или проектор, Twitch до 1440p/4K в режиме «1080p+ РФ» и меньше рекламы. Живые чаты для Twitch (история сообщений, смайлы 7TV/BTTV/FFZ) и Boosty, плавная авточастота экрана, таймер сна 15–90 мин, умная защита от сна и внешние плееры (Vimu, MX, VLC, Nova).
+              Читайте и пишите комментарии Boosty, ставьте 6 реакций и перематывайте по живым таймкодам прямо в плеере. Twitch до 1440p/4K в РФ, Мультистрим из 2 эфиров, живые чаты со смайлами, главы видео, быстрое переключение (▼), авточастота экрана и внешние плееры (Vimu, MX, VLC, Nova).
             </p>
           </article>
 
@@ -226,7 +226,7 @@
             </div>
             <h3 data-i18n="f3Title">Поиск по всем видео, голос и Избранное</h3>
             <p data-i18n="f3Text">
-              Находит любые ролики из ваших подписок и активные стримы за доли секунды, поддерживает голосовой ввод с пульта. Удерживайте OK на карточке видео, чтобы открыть канал автора, сохранить ролик в Избранное или найти похожие.
+              Находит любые ролики из подписок, активные стримы и каналы Twitch (включая записи VOD и клипы) за доли секунды, поддерживает голосовой ввод с пульта. Удерживайте OK на карточке, чтобы открыть канал, перейти к комментариям, добавить в Очередь, Избранное или найти похожие.
             </p>
           </article>
 
@@ -239,7 +239,7 @@
             </div>
             <h3 data-i18n="f4Title">3 темы оформления, масштаб под любой экран и автообновление</h3>
             <p data-i18n="f4Text">
-              Попробуйте переключить тему прямо здесь: Фирменная Twisty, строгая Тёмная для OLED и проекторов или Светлая. Три масштаба интерфейса и чата, единое симметричное меню настроек, полный перевод RU / EN, работа на Android 6.0+ и обновление прямо с телевизора.
+              Попробуйте переключить тему прямо здесь: Фирменная Twisty, строгая Тёмная для OLED и проекторов или Светлая. Честный масштаб сетки (5, 4 или 3 крупные колонки), безопасная ТВ-рамка, полный перевод RU / EN, работа на Android 6.0+ и обновление прямо с телевизора.
             </p>
             <div class="inline-theme-cards" role="group" aria-label="Выбор темы">
               <button type="button" class="theme-chip" data-set-theme="twisty" aria-pressed="true">
@@ -378,7 +378,7 @@ adb install -r twisty-v1.8.1.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               </div>
               <div class="key-row">
                 <dt><kbd data-i18n="kHoldOkKey">Удержание OK</kbd></dt>
-                <dd data-i18n="kHoldOk">Контекстное меню: Автор · Избранное ★ · Похожие по тегам</dd>
+                <dd data-i18n="kHoldOk">Контекстное меню: Автор · Комментарии · Очередь · Избранное ★ · Похожие</dd>
               </div>
               <div class="key-row">
                 <dt><kbd data-i18n="kBackKey">Назад ×2</kbd></dt>
@@ -400,7 +400,7 @@ adb install -r twisty-v1.8.1.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
               </div>
               <div class="key-row">
                 <dt><kbd>↑</kbd> / <kbd>↓</kbd> / <kbd data-i18n="kMenuKey">Меню</kbd></dt>
-                <dd data-i18n="kpMenu">Панель плеера: качество, скорость, аудио, субтитры, чат (Twitch/Boosty), таймер сна</dd>
+                <dd data-i18n="kpMenu">↑ / Меню — панель плеера (качество, комментарии и реакции Boosty, чат, скорость); ↓ — быстрое переключение эфиров и очереди</dd>
               </div>
               <div class="key-row">
                 <dt><kbd data-i18n="kBackSingle">Назад</kbd></dt>
@@ -547,7 +547,7 @@ adb install -r twisty-v1.8.1.apk<!-- AUTO-SYNC:ADB:END --></code></pre>
       </div>
     </div>
     <div class="lightbox-body">
-      <img id="lightboxImg" src="assets/screen-home.jpg?v=146" alt="" />
+      <img id="lightboxImg" src="assets/screen-home.jpg?v=181" alt="" />
     </div>
   </div>
 

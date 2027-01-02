@@ -25,6 +25,8 @@ Subscriptions, live streams, live chat with emotes, favorites, and fast search �
   &nbsp;·&nbsp;
   <a href="https://github.com/Haradreamer/twisty-releases/releases/latest/download/twisty-latest.apk"><strong>📥 Download APK</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://ru-twisty-tv.en.uptodown.com/android"><strong>Uptodown</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://4pda.to/forum/index.php?showtopic=1132767"><strong>4PDA</strong></a>
   &nbsp;·&nbsp;
   <a href="#-features">Features</a>

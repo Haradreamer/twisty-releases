@@ -29,6 +29,8 @@
   &nbsp;·&nbsp;
   <a href="https://4pda.to/forum/index.php?showtopic=1132767"><strong>4PDA</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://t.me/haradreamer_chat/3"><strong>💬 Telegram</strong></a>
+  &nbsp;·&nbsp;
   <a href="#-что-умеет-twisty">Возможности</a>
   &nbsp;·&nbsp;
   <a href="#-как-установить">Установка</a>
@@ -166,6 +168,7 @@ If you find **Twisty** useful, give it a ⭐ on [GitHub](https://github.com/Hara
 ## 💬 Связь и обсуждение
 
 - 🌐 [Сайт Twisty (Vercel)](https://twisty-tv.vercel.app/) · [Зеркало (GitHub Pages)](https://haradreamer.github.io/twisty-releases/)
+- 💬 [Чат Twisty в Telegram](https://t.me/haradreamer_chat/3) · [Канал релизов](https://t.me/haradreamer_dev)
 - 💬 [Тема на 4PDA](https://4pda.to/forum/index.php?showtopic=1132767)
 - 🐛 [Сообщить о проблеме](https://github.com/Haradreamer/twisty-releases/issues/new?template=bug_report.yml)
 - 💡 [Предложить идею](https://github.com/Haradreamer/twisty-releases/issues/new?template=feature_request.yml)

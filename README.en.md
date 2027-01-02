@@ -29,6 +29,8 @@ Subscriptions, live streams, live chat with emotes, favorites, and fast search �
   &nbsp;·&nbsp;
   <a href="https://4pda.to/forum/index.php?showtopic=1132767"><strong>4PDA</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://t.me/haradreamer_chat/3"><strong>💬 Telegram</strong></a>
+  &nbsp;·&nbsp;
   <a href="#-features">Features</a>
   &nbsp;·&nbsp;
   <a href="#-installation">Installation</a>
@@ -83,6 +85,7 @@ Works on any **Android TV / Google TV / Android 6.0+** box or projector (~3.7 MB
 ## 💬 Feedback
 
 - 🌐 [Project Website (Vercel)](https://twisty-tv.vercel.app/) · [Mirror (GitHub Pages)](https://haradreamer.github.io/twisty-releases/)
+- 💬 [Telegram Chat (Twisty)](https://t.me/haradreamer_chat/3) · [Release Channel](https://t.me/haradreamer_dev)
 - 💬 [4PDA Thread](https://4pda.to/forum/index.php?showtopic=1132767)
 - 🐛 [Report a bug](https://github.com/Haradreamer/twisty-releases/issues/new?template=bug_report.yml)
 - 💡 [Request a feature](https://github.com/Haradreamer/twisty-releases/issues/new?template=feature_request.yml)
